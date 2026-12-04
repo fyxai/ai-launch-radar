@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 6746,
-      "forks": 648,
+      "stars": 6767,
+      "forks": 654,
       "language": "Rust",
-      "pushed_at": "2026-12-03T17:53:35Z",
-      "updated_at": "2026-12-03T17:53:22Z"
+      "pushed_at": "2026-12-04T10:06:31Z",
+      "updated_at": "2026-12-04T08:46:50Z"
     },
     {
       "id": 83980248,
@@ -46,10 +46,21 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1110,
-      "forks": 386,
+      "forks": 389,
       "language": "Unknown",
       "pushed_at": "2026-12-02T06:23:27Z",
       "updated_at": "2026-11-30T06:08:59Z"
+    },
+    {
+      "id": 1178027836,
+      "full_name": "emotixco/claude-skills-founder",
+      "html_url": "https://github.com/emotixco/claude-skills-founder",
+      "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
+      "stars": 982,
+      "forks": 85,
+      "language": "Markdown",
+      "pushed_at": "2026-12-04T06:29:45Z",
+      "updated_at": "2026-12-04T07:19:57Z"
     },
     {
       "id": 158286982,
@@ -57,10 +68,21 @@
       "html_url": "https://github.com/maximmax42/Discord-CustomRP",
       "description": "Simple custom Rich Presence manager (Playing status) for Discord. Only supports Windows 7 and above. Features running on startup and minimizing to tray. Translated to multiple languages.",
       "stars": 980,
-      "forks": 131,
+      "forks": 130,
       "language": "C#",
       "pushed_at": "2026-12-03T15:48:36Z",
       "updated_at": "2026-12-03T17:46:09Z"
+    },
+    {
+      "id": 557249295,
+      "full_name": "johackim/awesome-indiehackers",
+      "html_url": "https://github.com/johackim/awesome-indiehackers",
+      "description": "Awesome list about indie hackers",
+      "stars": 676,
+      "forks": 73,
+      "language": "Unknown",
+      "pushed_at": "2026-12-04T00:28:38Z",
+      "updated_at": "2026-12-01T17:37:14Z"
     },
     {
       "id": 922299292,
@@ -72,17 +94,6 @@
       "language": "Swift",
       "pushed_at": "2026-11-29T20:55:12Z",
       "updated_at": "2026-12-01T21:04:07Z"
-    },
-    {
-      "id": 1165088446,
-      "full_name": "25H/MayeNano",
-      "html_url": "https://github.com/25H/MayeNano",
-      "description": "Maye Nano 是一款专注于快速启动工具。我们深知效率的本质是减法而非加法，因此摒弃一切冗余，仅保留最极致的启动体验。它坚持绿色无污染设计，不产生系统垃圾，旨在为 Windows 提供一种更轻盈、更现代的操控方式。",
-      "stars": 494,
-      "forks": 28,
-      "language": "C++",
-      "pushed_at": "2026-11-27T14:02:12Z",
-      "updated_at": "2026-12-03T07:53:56Z"
     },
     {
       "id": 1311068285,
@@ -100,11 +111,11 @@
       "full_name": "pegaltier/awesome-utils-dev",
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
-      "stars": 312,
-      "forks": 145,
+      "stars": 313,
+      "forks": 147,
       "language": "JavaScript",
       "pushed_at": "2026-11-27T20:38:47Z",
-      "updated_at": "2026-12-02T15:31:40Z"
+      "updated_at": "2026-12-03T22:49:57Z"
     },
     {
       "id": 994132867,
@@ -112,7 +123,7 @@
       "html_url": "https://github.com/DirectorySurf/awesome-launch-platforms",
       "description": "Curated list of platforms where you can launch, promote, and showcase your startup, product, or side project.",
       "stars": 276,
-      "forks": 112,
+      "forks": 113,
       "language": "Unknown",
       "pushed_at": "2026-12-03T17:08:39Z",
       "updated_at": "2026-11-28T13:53:37Z"
@@ -133,11 +144,11 @@
       "full_name": "cementostrichsport/Optimizer",
       "html_url": "https://github.com/cementostrichsport/Optimizer",
       "description": "Portable Windows tweaker: disable telemetry, manage services and startup, remove preinstalled apps, edit hosts, switch DNS. One window, every change reversible, no telemetry.",
-      "stars": 214,
-      "forks": 153,
+      "stars": 213,
+      "forks": 152,
       "language": "Unknown",
       "pushed_at": "2026-12-03T00:14:25Z",
-      "updated_at": "2026-12-03T12:31:12Z"
+      "updated_at": "2026-12-04T08:09:51Z"
     },
     {
       "id": 1359081910,
@@ -151,23 +162,12 @@
       "updated_at": "2026-12-03T09:46:47Z"
     },
     {
-      "id": 1179396737,
-      "full_name": "doanbactam/awesome-builder-programs",
-      "html_url": "https://github.com/doanbactam/awesome-builder-programs",
-      "description": "A curated list of programs, credits, grants, and perks for students, startups, and open-source builders.",
-      "stars": 167,
-      "forks": 21,
-      "language": "Unknown",
-      "pushed_at": "2026-11-25T01:47:33Z",
-      "updated_at": "2026-12-02T13:08:52Z"
-    },
-    {
       "id": 30541426,
       "full_name": "dlresende/extreme-carpaccio",
       "html_url": "https://github.com/dlresende/extreme-carpaccio",
       "description": "Slicing and coding game",
       "stars": 128,
-      "forks": 119,
+      "forks": 118,
       "language": "JavaScript",
       "pushed_at": "2026-12-03T10:31:53Z",
       "updated_at": "2026-11-01T16:44:59Z"
