@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 6783,
+      "stars": 6788,
       "forks": 658,
       "language": "Rust",
-      "pushed_at": "2026-12-05T06:28:49Z",
-      "updated_at": "2026-12-05T04:16:59Z"
+      "pushed_at": "2026-12-05T16:48:19Z",
+      "updated_at": "2026-12-05T14:32:21Z"
     },
     {
       "id": 83980248,
@@ -56,11 +56,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 984,
+      "stars": 985,
       "forks": 86,
       "language": "Markdown",
       "pushed_at": "2026-12-04T06:29:45Z",
-      "updated_at": "2026-12-04T21:49:55Z"
+      "updated_at": "2026-12-05T07:44:09Z"
     },
     {
       "id": 158286982,
@@ -70,7 +70,7 @@
       "stars": 979,
       "forks": 130,
       "language": "C#",
-      "pushed_at": "2026-12-03T15:48:36Z",
+      "pushed_at": "2026-12-05T11:07:24Z",
       "updated_at": "2026-12-04T20:38:51Z"
     },
     {
@@ -89,22 +89,44 @@
       "full_name": "25H/MayeNano",
       "html_url": "https://github.com/25H/MayeNano",
       "description": "Maye Nano 是一款专注于快速启动工具。我们深知效率的本质是减法而非加法，因此摒弃一切冗余，仅保留最极致的启动体验。它坚持绿色无污染设计，不产生系统垃圾，旨在为 Windows 提供一种更轻盈、更现代的操控方式。",
-      "stars": 496,
+      "stars": 498,
       "forks": 28,
       "language": "C++",
       "pushed_at": "2026-12-05T02:10:32Z",
-      "updated_at": "2026-12-04T11:15:26Z"
+      "updated_at": "2026-12-05T10:41:26Z"
+    },
+    {
+      "id": 834628174,
+      "full_name": "convex/convex-saas",
+      "html_url": "https://github.com/convex/convex-saas",
+      "description": "A production-ready Convex Stack for your next SaaS application with Convex Auth, Stripe, TanStack, Resend, Tailwindcss, and shadcn.",
+      "stars": 378,
+      "forks": 50,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-01T02:59:00Z",
+      "updated_at": "2026-12-05T12:51:25Z"
     },
     {
       "id": 1311068285,
       "full_name": "AIDevGTM/gtm-cofounder",
       "html_url": "https://github.com/AIDevGTM/gtm-cofounder",
       "description": "#1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Frankl & Czakon. MIT.",
-      "stars": 347,
+      "stars": 348,
       "forks": 31,
       "language": "Unknown",
       "pushed_at": "2026-11-30T19:27:25Z",
-      "updated_at": "2026-12-01T21:37:01Z"
+      "updated_at": "2026-12-05T11:29:49Z"
+    },
+    {
+      "id": 1201946559,
+      "full_name": "alchaincyf/naval-skill",
+      "html_url": "https://github.com/alchaincyf/naval-skill",
+      "description": "纳瓦尔.skill — Naval Ravikant的认知操作系统。由女娲.skill生成。",
+      "stars": 277,
+      "forks": 75,
+      "language": "Unknown",
+      "pushed_at": "2026-12-05T08:59:50Z",
+      "updated_at": "2026-12-05T08:51:53Z"
     },
     {
       "id": 994132867,
@@ -118,17 +140,6 @@
       "updated_at": "2026-11-28T13:53:37Z"
     },
     {
-      "id": 1159284606,
-      "full_name": "zupcode-com/awesome-free-services-for-your-next-startup-or-saas",
-      "html_url": "https://github.com/zupcode-com/awesome-free-services-for-your-next-startup-or-saas",
-      "description": "Build your next startup for FREE with services ranging from website design, app development, idea validation, user testing, saas feedback, seo audit, marketing hacks, growth consulting, fundraising help and many more services! by people from various subreddits. This list is curated manually and updated every week",
-      "stars": 231,
-      "forks": 30,
-      "language": "Unknown",
-      "pushed_at": "2026-11-30T05:59:58Z",
-      "updated_at": "2026-12-03T09:37:22Z"
-    },
-    {
       "id": 1481344464,
       "full_name": "cementostrichsport/Optimizer",
       "html_url": "https://github.com/cementostrichsport/Optimizer",
@@ -138,17 +149,6 @@
       "language": "Unknown",
       "pushed_at": "2026-12-03T00:14:25Z",
       "updated_at": "2026-12-05T05:53:42Z"
-    },
-    {
-      "id": 1359081910,
-      "full_name": "alvinunreal/awesome-submitlist",
-      "html_url": "https://github.com/alvinunreal/awesome-submitlist",
-      "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
-      "stars": 190,
-      "forks": 22,
-      "language": "JavaScript",
-      "pushed_at": "2026-11-30T06:37:23Z",
-      "updated_at": "2026-12-03T09:46:47Z"
     },
     {
       "id": 30541426,
