@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 6812,
-      "forks": 665,
+      "stars": 6831,
+      "forks": 667,
       "language": "Rust",
-      "pushed_at": "2026-12-06T12:21:20Z",
-      "updated_at": "2026-12-06T12:09:25Z"
+      "pushed_at": "2026-12-06T22:37:13Z",
+      "updated_at": "2026-12-06T22:08:05Z"
     },
     {
       "id": 83980248,
@@ -34,44 +34,44 @@
       "full_name": "bahmutov/start-server-and-test",
       "html_url": "https://github.com/bahmutov/start-server-and-test",
       "description": "Starts server, waits for URL, then runs test command; when the tests end, shuts down server",
-      "stars": 1586,
+      "stars": 1585,
       "forks": 98,
       "language": "JavaScript",
       "pushed_at": "2026-12-02T02:22:24Z",
-      "updated_at": "2026-11-22T16:44:40Z"
+      "updated_at": "2026-12-06T16:09:34Z"
     },
     {
       "id": 76633312,
       "full_name": "Ibexoft/awesome-startup-tools-list",
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
-      "stars": 1111,
+      "stars": 1112,
       "forks": 393,
       "language": "Unknown",
       "pushed_at": "2026-12-02T06:23:27Z",
-      "updated_at": "2026-12-05T22:54:34Z"
+      "updated_at": "2026-12-06T14:06:46Z"
     },
     {
       "id": 1178027836,
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 990,
+      "stars": 992,
       "forks": 86,
       "language": "Markdown",
       "pushed_at": "2026-12-04T06:29:45Z",
-      "updated_at": "2026-12-06T12:56:23Z"
+      "updated_at": "2026-12-06T21:12:52Z"
     },
     {
       "id": 158286982,
       "full_name": "maximmax42/Discord-CustomRP",
       "html_url": "https://github.com/maximmax42/Discord-CustomRP",
       "description": "Simple custom Rich Presence manager (Playing status) for Discord. Only supports Windows 7 and above. Features running on startup and minimizing to tray. Translated to multiple languages.",
-      "stars": 979,
+      "stars": 980,
       "forks": 130,
       "language": "C#",
       "pushed_at": "2026-12-05T11:07:24Z",
-      "updated_at": "2026-12-04T20:38:51Z"
+      "updated_at": "2026-12-06T14:22:30Z"
     },
     {
       "id": 557249295,
@@ -79,7 +79,7 @@
       "html_url": "https://github.com/johackim/awesome-indiehackers",
       "description": "Awesome list about indie hackers",
       "stars": 676,
-      "forks": 74,
+      "forks": 73,
       "language": "Unknown",
       "pushed_at": "2026-12-04T00:28:38Z",
       "updated_at": "2026-12-01T17:37:14Z"
@@ -111,11 +111,11 @@
       "full_name": "AIDevGTM/gtm-cofounder",
       "html_url": "https://github.com/AIDevGTM/gtm-cofounder",
       "description": "#1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Frankl & Czakon. MIT.",
-      "stars": 348,
-      "forks": 31,
+      "stars": 349,
+      "forks": 32,
       "language": "Unknown",
       "pushed_at": "2026-11-30T19:27:25Z",
-      "updated_at": "2026-12-05T11:29:49Z"
+      "updated_at": "2026-12-06T14:29:49Z"
     },
     {
       "id": 1201946559,
@@ -133,22 +133,22 @@
       "full_name": "DirectorySurf/awesome-launch-platforms",
       "html_url": "https://github.com/DirectorySurf/awesome-launch-platforms",
       "description": "Curated list of platforms where you can launch, promote, and showcase your startup, product, or side project.",
-      "stars": 276,
-      "forks": 114,
+      "stars": 277,
+      "forks": 116,
       "language": "Unknown",
       "pushed_at": "2026-12-03T17:08:39Z",
-      "updated_at": "2026-11-28T13:53:37Z"
+      "updated_at": "2026-12-06T14:06:54Z"
     },
     {
       "id": 1481344464,
       "full_name": "cementostrichsport/Optimizer",
       "html_url": "https://github.com/cementostrichsport/Optimizer",
       "description": "Portable Windows tweaker: disable telemetry, manage services and startup, remove preinstalled apps, edit hosts, switch DNS. One window, every change reversible, no telemetry.",
-      "stars": 211,
+      "stars": 208,
       "forks": 151,
       "language": "Unknown",
       "pushed_at": "2026-12-03T00:14:25Z",
-      "updated_at": "2026-12-06T11:05:09Z"
+      "updated_at": "2026-12-06T17:35:27Z"
     },
     {
       "id": 30541426,
