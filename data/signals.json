@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 6843,
-      "forks": 667,
+      "stars": 6872,
+      "forks": 674,
       "language": "Rust",
-      "pushed_at": "2026-12-07T06:15:10Z",
-      "updated_at": "2026-12-07T06:33:16Z"
+      "pushed_at": "2026-12-07T21:28:56Z",
+      "updated_at": "2026-12-07T21:21:42Z"
     },
     {
       "id": 83980248,
@@ -30,37 +30,15 @@
       "updated_at": "2026-11-29T15:07:38Z"
     },
     {
-      "id": 109404010,
-      "full_name": "bahmutov/start-server-and-test",
-      "html_url": "https://github.com/bahmutov/start-server-and-test",
-      "description": "Starts server, waits for URL, then runs test command; when the tests end, shuts down server",
-      "stars": 1585,
-      "forks": 98,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-02T02:22:24Z",
-      "updated_at": "2026-12-06T16:09:34Z"
-    },
-    {
-      "id": 76633312,
-      "full_name": "Ibexoft/awesome-startup-tools-list",
-      "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
-      "description": "List of all tools startups should use.",
-      "stars": 1112,
-      "forks": 395,
-      "language": "Unknown",
-      "pushed_at": "2026-12-02T06:23:27Z",
-      "updated_at": "2026-12-06T14:06:46Z"
-    },
-    {
       "id": 1178027836,
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 994,
-      "forks": 86,
+      "stars": 998,
+      "forks": 89,
       "language": "Markdown",
       "pushed_at": "2026-12-04T06:29:45Z",
-      "updated_at": "2026-12-07T00:20:21Z"
+      "updated_at": "2026-12-07T17:05:55Z"
     },
     {
       "id": 158286982,
@@ -89,22 +67,33 @@
       "full_name": "25H/MayeNano",
       "html_url": "https://github.com/25H/MayeNano",
       "description": "Maye Nano 是一款专注于快速启动工具。我们深知效率的本质是减法而非加法，因此摒弃一切冗余，仅保留最极致的启动体验。它坚持绿色无污染设计，不产生系统垃圾，旨在为 Windows 提供一种更轻盈、更现代的操控方式。",
-      "stars": 501,
+      "stars": 500,
       "forks": 28,
       "language": "C++",
       "pushed_at": "2026-12-05T02:10:32Z",
-      "updated_at": "2026-12-07T01:40:50Z"
+      "updated_at": "2026-12-07T06:51:35Z"
     },
     {
-      "id": 834628174,
-      "full_name": "convex/convex-saas",
-      "html_url": "https://github.com/convex/convex-saas",
-      "description": "A production-ready Convex Stack for your next SaaS application with Convex Auth, Stripe, TanStack, Resend, Tailwindcss, and shadcn.",
-      "stars": 379,
-      "forks": 50,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-01T02:59:00Z",
-      "updated_at": "2026-12-07T03:40:48Z"
+      "id": 1311068285,
+      "full_name": "AIDevGTM/gtm-cofounder",
+      "html_url": "https://github.com/AIDevGTM/gtm-cofounder",
+      "description": "#1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Frankl & Czakon. MIT.",
+      "stars": 349,
+      "forks": 32,
+      "language": "Unknown",
+      "pushed_at": "2026-12-07T19:52:32Z",
+      "updated_at": "2026-12-06T14:29:49Z"
+    },
+    {
+      "id": 72835816,
+      "full_name": "pegaltier/awesome-utils-dev",
+      "html_url": "https://github.com/pegaltier/awesome-utils-dev",
+      "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
+      "stars": 313,
+      "forks": 149,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-07T17:00:51Z",
+      "updated_at": "2026-12-03T22:49:57Z"
     },
     {
       "id": 1201946559,
@@ -122,22 +111,33 @@
       "full_name": "DirectorySurf/awesome-launch-platforms",
       "html_url": "https://github.com/DirectorySurf/awesome-launch-platforms",
       "description": "Curated list of platforms where you can launch, promote, and showcase your startup, product, or side project.",
-      "stars": 277,
-      "forks": 116,
+      "stars": 278,
+      "forks": 117,
       "language": "Unknown",
       "pushed_at": "2026-12-03T17:08:39Z",
-      "updated_at": "2026-12-06T14:06:54Z"
+      "updated_at": "2026-12-07T09:02:21Z"
+    },
+    {
+      "id": 1159284606,
+      "full_name": "zupcode-com/awesome-free-services-for-your-next-startup-or-saas",
+      "html_url": "https://github.com/zupcode-com/awesome-free-services-for-your-next-startup-or-saas",
+      "description": "Build your next startup for FREE with services ranging from website design, app development, idea validation, user testing, saas feedback, seo audit, marketing hacks, growth consulting, fundraising help and many more services! by people from various subreddits. This list is curated manually and updated every week",
+      "stars": 231,
+      "forks": 30,
+      "language": "Unknown",
+      "pushed_at": "2026-12-07T07:44:12Z",
+      "updated_at": "2026-12-03T09:37:22Z"
     },
     {
       "id": 1481344464,
       "full_name": "cementostrichsport/Optimizer",
       "html_url": "https://github.com/cementostrichsport/Optimizer",
       "description": "Portable Windows tweaker: disable telemetry, manage services and startup, remove preinstalled apps, edit hosts, switch DNS. One window, every change reversible, no telemetry.",
-      "stars": 209,
-      "forks": 152,
+      "stars": 206,
+      "forks": 151,
       "language": "Unknown",
       "pushed_at": "2026-12-03T00:14:25Z",
-      "updated_at": "2026-12-07T05:14:02Z"
+      "updated_at": "2026-12-07T16:10:37Z"
     },
     {
       "id": 1359081910,
@@ -166,11 +166,11 @@
       "full_name": "jplock/awesome-fintech",
       "html_url": "https://github.com/jplock/awesome-fintech",
       "description": "Curated list of awesome Fintech startup companies",
-      "stars": 114,
-      "forks": 127,
+      "stars": 115,
+      "forks": 128,
       "language": "Unknown",
       "pushed_at": "2026-12-04T15:14:56Z",
-      "updated_at": "2026-12-07T00:27:01Z"
+      "updated_at": "2026-12-07T09:52:40Z"
     }
   ]
 }
