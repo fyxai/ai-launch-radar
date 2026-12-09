@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 6895,
-      "forks": 678,
+      "stars": 6906,
+      "forks": 679,
       "language": "Rust",
-      "pushed_at": "2026-12-08T23:11:33Z",
-      "updated_at": "2026-12-08T22:45:12Z"
+      "pushed_at": "2026-12-09T08:55:22Z",
+      "updated_at": "2026-12-09T09:35:56Z"
     },
     {
       "id": 76633312,
@@ -24,7 +24,7 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1115,
-      "forks": 402,
+      "forks": 404,
       "language": "Unknown",
       "pushed_at": "2026-12-08T14:16:46Z",
       "updated_at": "2026-12-08T06:26:25Z"
@@ -34,22 +34,22 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1003,
+      "stars": 1005,
       "forks": 89,
       "language": "Markdown",
       "pushed_at": "2026-12-08T17:20:12Z",
-      "updated_at": "2026-12-08T19:16:20Z"
+      "updated_at": "2026-12-09T07:55:42Z"
     },
     {
       "id": 158286982,
       "full_name": "maximmax42/Discord-CustomRP",
       "html_url": "https://github.com/maximmax42/Discord-CustomRP",
       "description": "Simple custom Rich Presence manager (Playing status) for Discord. Only supports Windows 7 and above. Features running on startup and minimizing to tray. Translated to multiple languages.",
-      "stars": 980,
+      "stars": 982,
       "forks": 130,
       "language": "C#",
       "pushed_at": "2026-12-05T11:07:24Z",
-      "updated_at": "2026-12-06T14:22:30Z"
+      "updated_at": "2026-12-09T08:07:16Z"
     },
     {
       "id": 557249295,
@@ -67,11 +67,11 @@
       "full_name": "25H/MayeNano",
       "html_url": "https://github.com/25H/MayeNano",
       "description": "Maye Nano 是一款专注于快速启动工具。我们深知效率的本质是减法而非加法，因此摒弃一切冗余，仅保留最极致的启动体验。它坚持绿色无污染设计，不产生系统垃圾，旨在为 Windows 提供一种更轻盈、更现代的操控方式。",
-      "stars": 500,
+      "stars": 501,
       "forks": 28,
       "language": "C++",
       "pushed_at": "2026-12-08T06:24:25Z",
-      "updated_at": "2026-12-08T13:10:43Z"
+      "updated_at": "2026-12-09T07:03:29Z"
     },
     {
       "id": 1311068285,
@@ -90,7 +90,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 312,
-      "forks": 151,
+      "forks": 152,
       "language": "JavaScript",
       "pushed_at": "2026-12-08T15:33:25Z",
       "updated_at": "2026-12-08T21:19:29Z"
@@ -133,11 +133,11 @@
       "full_name": "alvinunreal/awesome-submitlist",
       "html_url": "https://github.com/alvinunreal/awesome-submitlist",
       "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
-      "stars": 190,
+      "stars": 193,
       "forks": 22,
       "language": "JavaScript",
       "pushed_at": "2026-12-07T06:36:21Z",
-      "updated_at": "2026-12-03T09:46:47Z"
+      "updated_at": "2026-12-09T05:33:57Z"
     },
     {
       "id": 30541426,
@@ -156,7 +156,7 @@
       "html_url": "https://github.com/jplock/awesome-fintech",
       "description": "Curated list of awesome Fintech startup companies",
       "stars": 115,
-      "forks": 128,
+      "forks": 129,
       "language": "Unknown",
       "pushed_at": "2026-12-04T15:14:56Z",
       "updated_at": "2026-12-07T09:52:40Z"
