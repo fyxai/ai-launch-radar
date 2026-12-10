@@ -12,33 +12,44 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 6931,
-      "forks": 680,
+      "stars": 6936,
+      "forks": 684,
       "language": "Rust",
-      "pushed_at": "2026-12-09T23:59:41Z",
-      "updated_at": "2026-12-10T00:49:18Z"
+      "pushed_at": "2026-12-10T16:14:12Z",
+      "updated_at": "2026-12-10T18:58:47Z"
+    },
+    {
+      "id": 109404010,
+      "full_name": "bahmutov/start-server-and-test",
+      "html_url": "https://github.com/bahmutov/start-server-and-test",
+      "description": "Starts server, waits for URL, then runs test command; when the tests end, shuts down server",
+      "stars": 1586,
+      "forks": 99,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-10T07:15:22Z",
+      "updated_at": "2026-12-08T02:39:46Z"
     },
     {
       "id": 76633312,
       "full_name": "Ibexoft/awesome-startup-tools-list",
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
-      "stars": 1115,
-      "forks": 405,
+      "stars": 1116,
+      "forks": 408,
       "language": "Unknown",
       "pushed_at": "2026-12-08T14:16:46Z",
-      "updated_at": "2026-12-08T06:26:25Z"
+      "updated_at": "2026-12-10T06:42:07Z"
     },
     {
       "id": 1178027836,
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1007,
-      "forks": 89,
+      "stars": 1010,
+      "forks": 90,
       "language": "Markdown",
       "pushed_at": "2026-12-08T17:20:12Z",
-      "updated_at": "2026-12-10T00:44:58Z"
+      "updated_at": "2026-12-10T17:21:46Z"
     },
     {
       "id": 158286982,
@@ -48,7 +59,7 @@
       "stars": 983,
       "forks": 130,
       "language": "C#",
-      "pushed_at": "2026-12-05T11:07:24Z",
+      "pushed_at": "2026-12-10T17:01:02Z",
       "updated_at": "2026-12-09T11:34:34Z"
     },
     {
@@ -56,11 +67,11 @@
       "full_name": "johackim/awesome-indiehackers",
       "html_url": "https://github.com/johackim/awesome-indiehackers",
       "description": "Awesome list about indie hackers",
-      "stars": 677,
+      "stars": 678,
       "forks": 73,
       "language": "Unknown",
       "pushed_at": "2026-12-04T00:28:38Z",
-      "updated_at": "2026-12-09T16:01:57Z"
+      "updated_at": "2026-12-10T09:52:52Z"
     },
     {
       "id": 1165088446,
@@ -90,9 +101,9 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 312,
-      "forks": 151,
+      "forks": 154,
       "language": "JavaScript",
-      "pushed_at": "2026-12-09T16:05:40Z",
+      "pushed_at": "2026-12-10T16:59:35Z",
       "updated_at": "2026-12-08T21:19:29Z"
     },
     {
@@ -100,11 +111,11 @@
       "full_name": "alchaincyf/naval-skill",
       "html_url": "https://github.com/alchaincyf/naval-skill",
       "description": "纳瓦尔.skill — Naval Ravikant的认知操作系统。由女娲.skill生成。",
-      "stars": 280,
+      "stars": 281,
       "forks": 75,
       "language": "Unknown",
       "pushed_at": "2026-12-08T03:57:46Z",
-      "updated_at": "2026-12-09T10:39:53Z"
+      "updated_at": "2026-12-10T14:04:26Z"
     },
     {
       "id": 994132867,
@@ -140,17 +151,6 @@
       "updated_at": "2026-12-09T11:02:28Z"
     },
     {
-      "id": 30541426,
-      "full_name": "dlresende/extreme-carpaccio",
-      "html_url": "https://github.com/dlresende/extreme-carpaccio",
-      "description": "Slicing and coding game",
-      "stars": 128,
-      "forks": 119,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-03T10:31:53Z",
-      "updated_at": "2026-11-01T16:44:59Z"
-    },
-    {
       "id": 477501459,
       "full_name": "jplock/awesome-fintech",
       "html_url": "https://github.com/jplock/awesome-fintech",
@@ -166,11 +166,11 @@
       "full_name": "alec-c4/kickstart",
       "html_url": "https://github.com/alec-c4/kickstart",
       "description": "Ruby on Rails application templates",
-      "stars": 104,
+      "stars": 105,
       "forks": 8,
       "language": "Ruby",
       "pushed_at": "2026-12-04T11:31:08Z",
-      "updated_at": "2026-12-08T11:35:48Z"
+      "updated_at": "2026-12-10T08:04:55Z"
     }
   ]
 }
