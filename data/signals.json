@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 6936,
+      "stars": 6957,
       "forks": 684,
       "language": "Rust",
-      "pushed_at": "2026-12-10T16:14:12Z",
-      "updated_at": "2026-12-10T18:58:47Z"
+      "pushed_at": "2026-12-11T05:49:26Z",
+      "updated_at": "2026-12-11T09:44:27Z"
     },
     {
       "id": 109404010,
@@ -35,7 +35,7 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1116,
-      "forks": 408,
+      "forks": 410,
       "language": "Unknown",
       "pushed_at": "2026-12-08T14:16:46Z",
       "updated_at": "2026-12-10T06:42:07Z"
@@ -45,11 +45,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1010,
-      "forks": 90,
+      "stars": 1016,
+      "forks": 91,
       "language": "Markdown",
-      "pushed_at": "2026-12-08T17:20:12Z",
-      "updated_at": "2026-12-10T17:21:46Z"
+      "pushed_at": "2026-12-10T19:32:50Z",
+      "updated_at": "2026-12-11T09:18:09Z"
     },
     {
       "id": 158286982,
@@ -101,7 +101,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 312,
-      "forks": 154,
+      "forks": 153,
       "language": "JavaScript",
       "pushed_at": "2026-12-10T16:59:35Z",
       "updated_at": "2026-12-08T21:19:29Z"
@@ -111,11 +111,11 @@
       "full_name": "alchaincyf/naval-skill",
       "html_url": "https://github.com/alchaincyf/naval-skill",
       "description": "纳瓦尔.skill — Naval Ravikant的认知操作系统。由女娲.skill生成。",
-      "stars": 281,
+      "stars": 282,
       "forks": 75,
       "language": "Unknown",
       "pushed_at": "2026-12-08T03:57:46Z",
-      "updated_at": "2026-12-10T14:04:26Z"
+      "updated_at": "2026-12-11T05:14:49Z"
     },
     {
       "id": 994132867,
@@ -123,7 +123,7 @@
       "html_url": "https://github.com/DirectorySurf/awesome-launch-platforms",
       "description": "Curated list of platforms where you can launch, promote, and showcase your startup, product, or side project.",
       "stars": 278,
-      "forks": 119,
+      "forks": 118,
       "language": "Unknown",
       "pushed_at": "2026-12-03T17:08:39Z",
       "updated_at": "2026-12-07T09:02:21Z"
@@ -133,11 +133,11 @@
       "full_name": "zupcode-com/awesome-free-services-for-your-next-startup-or-saas",
       "html_url": "https://github.com/zupcode-com/awesome-free-services-for-your-next-startup-or-saas",
       "description": "Build your next startup for FREE with services ranging from website design, app development, idea validation, user testing, saas feedback, seo audit, marketing hacks, growth consulting, fundraising help and many more services! by people from various subreddits. This list is curated manually and updated every week",
-      "stars": 231,
+      "stars": 232,
       "forks": 30,
       "language": "Unknown",
       "pushed_at": "2026-12-07T07:44:12Z",
-      "updated_at": "2026-12-03T09:37:22Z"
+      "updated_at": "2026-12-11T05:51:50Z"
     },
     {
       "id": 1359081910,
@@ -156,7 +156,7 @@
       "html_url": "https://github.com/jplock/awesome-fintech",
       "description": "Curated list of awesome Fintech startup companies",
       "stars": 115,
-      "forks": 129,
+      "forks": 130,
       "language": "Unknown",
       "pushed_at": "2026-12-04T15:14:56Z",
       "updated_at": "2026-12-07T09:52:40Z"
