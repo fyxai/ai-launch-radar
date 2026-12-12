@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 6970,
-      "forks": 687,
+      "stars": 6980,
+      "forks": 668,
       "language": "Rust",
       "pushed_at": "2026-12-11T19:58:05Z",
-      "updated_at": "2026-12-12T04:50:01Z"
+      "updated_at": "2026-12-12T20:51:00Z"
     },
     {
       "id": 109404010,
@@ -35,7 +35,7 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1116,
-      "forks": 412,
+      "forks": 414,
       "language": "Unknown",
       "pushed_at": "2026-12-08T14:16:46Z",
       "updated_at": "2026-12-10T06:42:07Z"
@@ -45,11 +45,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1023,
+      "stars": 1028,
       "forks": 91,
       "language": "Markdown",
       "pushed_at": "2026-12-10T19:32:50Z",
-      "updated_at": "2026-12-12T02:29:11Z"
+      "updated_at": "2026-12-12T19:32:42Z"
     },
     {
       "id": 158286982,
@@ -89,33 +89,33 @@
       "full_name": "AIDevGTM/gtm-cofounder",
       "html_url": "https://github.com/AIDevGTM/gtm-cofounder",
       "description": "#1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Frankl & Czakon. MIT.",
-      "stars": 351,
+      "stars": 352,
       "forks": 32,
       "language": "Unknown",
       "pushed_at": "2026-12-07T19:52:32Z",
-      "updated_at": "2026-12-09T14:51:50Z"
+      "updated_at": "2026-12-12T05:56:14Z"
     },
     {
       "id": 72835816,
       "full_name": "pegaltier/awesome-utils-dev",
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
-      "stars": 312,
-      "forks": 156,
+      "stars": 311,
+      "forks": 159,
       "language": "JavaScript",
       "pushed_at": "2026-12-10T16:59:35Z",
-      "updated_at": "2026-12-08T21:19:29Z"
+      "updated_at": "2026-12-12T05:21:23Z"
     },
     {
       "id": 1201946559,
       "full_name": "alchaincyf/naval-skill",
       "html_url": "https://github.com/alchaincyf/naval-skill",
       "description": "纳瓦尔.skill — Naval Ravikant的认知操作系统。由女娲.skill生成。",
-      "stars": 282,
+      "stars": 283,
       "forks": 75,
       "language": "Unknown",
       "pushed_at": "2026-12-08T03:57:46Z",
-      "updated_at": "2026-12-11T05:14:49Z"
+      "updated_at": "2026-12-12T13:36:42Z"
     },
     {
       "id": 994132867,
@@ -123,7 +123,7 @@
       "html_url": "https://github.com/DirectorySurf/awesome-launch-platforms",
       "description": "Curated list of platforms where you can launch, promote, and showcase your startup, product, or side project.",
       "stars": 278,
-      "forks": 119,
+      "forks": 120,
       "language": "Unknown",
       "pushed_at": "2026-12-03T17:08:39Z",
       "updated_at": "2026-12-07T09:02:21Z"
@@ -144,11 +144,11 @@
       "full_name": "alvinunreal/awesome-submitlist",
       "html_url": "https://github.com/alvinunreal/awesome-submitlist",
       "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
-      "stars": 195,
-      "forks": 22,
+      "stars": 194,
+      "forks": 20,
       "language": "JavaScript",
       "pushed_at": "2026-12-07T06:36:21Z",
-      "updated_at": "2026-12-12T04:50:22Z"
+      "updated_at": "2026-12-12T05:39:01Z"
     },
     {
       "id": 477501459,
