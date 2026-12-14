@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 6991,
-      "forks": 668,
+      "stars": 7007,
+      "forks": 669,
       "language": "Rust",
       "pushed_at": "2026-12-13T02:17:13Z",
-      "updated_at": "2026-12-13T11:47:40Z"
+      "updated_at": "2026-12-14T05:32:35Z"
     },
     {
       "id": 109404010,
@@ -34,22 +34,22 @@
       "full_name": "Ibexoft/awesome-startup-tools-list",
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
-      "stars": 1116,
-      "forks": 416,
+      "stars": 1117,
+      "forks": 417,
       "language": "Unknown",
       "pushed_at": "2026-12-08T14:16:46Z",
-      "updated_at": "2026-12-10T06:42:07Z"
+      "updated_at": "2026-12-14T03:56:00Z"
     },
     {
       "id": 1178027836,
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1034,
+      "stars": 1036,
       "forks": 91,
       "language": "Markdown",
       "pushed_at": "2026-12-10T19:32:50Z",
-      "updated_at": "2026-12-13T11:49:12Z"
+      "updated_at": "2026-12-13T22:00:45Z"
     },
     {
       "id": 158286982,
@@ -78,11 +78,11 @@
       "full_name": "25H/MayeNano",
       "html_url": "https://github.com/25H/MayeNano",
       "description": "Maye Nano 是一款专注于快速启动工具。我们深知效率的本质是减法而非加法，因此摒弃一切冗余，仅保留最极致的启动体验。它坚持绿色无污染设计，不产生系统垃圾，旨在为 Windows 提供一种更轻盈、更现代的操控方式。",
-      "stars": 501,
+      "stars": 503,
       "forks": 28,
       "language": "C++",
       "pushed_at": "2026-12-08T06:24:25Z",
-      "updated_at": "2026-12-13T10:56:47Z"
+      "updated_at": "2026-12-14T03:15:24Z"
     },
     {
       "id": 1311068285,
@@ -100,33 +100,22 @@
       "full_name": "pegaltier/awesome-utils-dev",
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
-      "stars": 311,
-      "forks": 163,
+      "stars": 312,
+      "forks": 162,
       "language": "JavaScript",
       "pushed_at": "2026-12-10T16:59:35Z",
-      "updated_at": "2026-12-12T05:21:23Z"
+      "updated_at": "2026-12-13T16:19:19Z"
     },
     {
       "id": 1201946559,
       "full_name": "alchaincyf/naval-skill",
       "html_url": "https://github.com/alchaincyf/naval-skill",
       "description": "纳瓦尔.skill — Naval Ravikant的认知操作系统。由女娲.skill生成。",
-      "stars": 283,
+      "stars": 285,
       "forks": 75,
       "language": "Unknown",
       "pushed_at": "2026-12-08T03:57:46Z",
-      "updated_at": "2026-12-12T13:36:42Z"
-    },
-    {
-      "id": 994132867,
-      "full_name": "DirectorySurf/awesome-launch-platforms",
-      "html_url": "https://github.com/DirectorySurf/awesome-launch-platforms",
-      "description": "Curated list of platforms where you can launch, promote, and showcase your startup, product, or side project.",
-      "stars": 278,
-      "forks": 123,
-      "language": "Unknown",
-      "pushed_at": "2026-12-03T17:08:39Z",
-      "updated_at": "2026-12-07T09:02:21Z"
+      "updated_at": "2026-12-14T05:01:37Z"
     },
     {
       "id": 1159284606,
@@ -144,11 +133,22 @@
       "full_name": "alvinunreal/awesome-submitlist",
       "html_url": "https://github.com/alvinunreal/awesome-submitlist",
       "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
-      "stars": 194,
+      "stars": 195,
       "forks": 20,
       "language": "JavaScript",
       "pushed_at": "2026-12-07T06:36:21Z",
-      "updated_at": "2026-12-12T05:39:01Z"
+      "updated_at": "2026-12-13T13:52:15Z"
+    },
+    {
+      "id": 73848752,
+      "full_name": "HenrikBengtsson/startup",
+      "html_url": "https://github.com/HenrikBengtsson/startup",
+      "description": ":wrench: R package: startup - Friendly R Startup Configuration",
+      "stars": 170,
+      "forks": 6,
+      "language": "R",
+      "pushed_at": "2026-12-13T20:51:55Z",
+      "updated_at": "2026-11-25T04:07:13Z"
     },
     {
       "id": 477501459,
