@@ -5,29 +5,29 @@
     "type": "github-search",
     "query": "topic:startup stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 112,
+  "total_found": 113,
   "items": [
     {
       "id": 1092407718,
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7007,
-      "forks": 669,
+      "stars": 7018,
+      "forks": 673,
       "language": "Rust",
-      "pushed_at": "2026-12-13T02:17:13Z",
-      "updated_at": "2026-12-14T05:32:35Z"
+      "pushed_at": "2026-12-14T23:39:52Z",
+      "updated_at": "2026-12-15T04:18:41Z"
     },
     {
       "id": 109404010,
       "full_name": "bahmutov/start-server-and-test",
       "html_url": "https://github.com/bahmutov/start-server-and-test",
       "description": "Starts server, waits for URL, then runs test command; when the tests end, shuts down server",
-      "stars": 1586,
+      "stars": 1585,
       "forks": 99,
       "language": "JavaScript",
-      "pushed_at": "2026-12-10T07:15:22Z",
-      "updated_at": "2026-12-08T02:39:46Z"
+      "pushed_at": "2026-12-14T07:19:05Z",
+      "updated_at": "2026-12-14T12:05:53Z"
     },
     {
       "id": 76633312,
@@ -35,7 +35,7 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1117,
-      "forks": 417,
+      "forks": 421,
       "language": "Unknown",
       "pushed_at": "2026-12-08T14:16:46Z",
       "updated_at": "2026-12-14T03:56:00Z"
@@ -45,11 +45,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1036,
+      "stars": 1053,
       "forks": 91,
       "language": "Markdown",
       "pushed_at": "2026-12-10T19:32:50Z",
-      "updated_at": "2026-12-13T22:00:45Z"
+      "updated_at": "2026-12-15T00:22:38Z"
     },
     {
       "id": 158286982,
@@ -57,32 +57,21 @@
       "html_url": "https://github.com/maximmax42/Discord-CustomRP",
       "description": "Simple custom Rich Presence manager (Playing status) for Discord. Only supports Windows 7 and above. Features running on startup and minimizing to tray. Translated to multiple languages.",
       "stars": 982,
-      "forks": 130,
+      "forks": 131,
       "language": "C#",
       "pushed_at": "2026-12-10T17:01:02Z",
       "updated_at": "2026-12-11T16:32:46Z"
-    },
-    {
-      "id": 557249295,
-      "full_name": "johackim/awesome-indiehackers",
-      "html_url": "https://github.com/johackim/awesome-indiehackers",
-      "description": "Awesome list about indie hackers",
-      "stars": 677,
-      "forks": 72,
-      "language": "Unknown",
-      "pushed_at": "2026-12-04T00:28:38Z",
-      "updated_at": "2026-12-13T12:01:31Z"
     },
     {
       "id": 1165088446,
       "full_name": "25H/MayeNano",
       "html_url": "https://github.com/25H/MayeNano",
       "description": "Maye Nano 是一款专注于快速启动工具。我们深知效率的本质是减法而非加法，因此摒弃一切冗余，仅保留最极致的启动体验。它坚持绿色无污染设计，不产生系统垃圾，旨在为 Windows 提供一种更轻盈、更现代的操控方式。",
-      "stars": 503,
-      "forks": 28,
+      "stars": 502,
+      "forks": 29,
       "language": "C++",
       "pushed_at": "2026-12-08T06:24:25Z",
-      "updated_at": "2026-12-14T03:15:24Z"
+      "updated_at": "2026-12-14T14:16:07Z"
     },
     {
       "id": 1311068285,
@@ -92,7 +81,7 @@
       "stars": 352,
       "forks": 32,
       "language": "Unknown",
-      "pushed_at": "2026-12-07T19:52:32Z",
+      "pushed_at": "2026-12-15T02:04:20Z",
       "updated_at": "2026-12-12T05:56:14Z"
     },
     {
@@ -100,11 +89,11 @@
       "full_name": "pegaltier/awesome-utils-dev",
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
-      "stars": 312,
-      "forks": 162,
+      "stars": 313,
+      "forks": 164,
       "language": "JavaScript",
-      "pushed_at": "2026-12-10T16:59:35Z",
-      "updated_at": "2026-12-13T16:19:19Z"
+      "pushed_at": "2026-12-14T10:11:45Z",
+      "updated_at": "2026-12-14T16:17:50Z"
     },
     {
       "id": 1201946559,
@@ -125,7 +114,7 @@
       "stars": 232,
       "forks": 30,
       "language": "Unknown",
-      "pushed_at": "2026-12-07T07:44:12Z",
+      "pushed_at": "2026-12-14T06:08:18Z",
       "updated_at": "2026-12-11T05:51:50Z"
     },
     {
@@ -133,11 +122,11 @@
       "full_name": "alvinunreal/awesome-submitlist",
       "html_url": "https://github.com/alvinunreal/awesome-submitlist",
       "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
-      "stars": 195,
+      "stars": 198,
       "forks": 20,
       "language": "JavaScript",
-      "pushed_at": "2026-12-07T06:36:21Z",
-      "updated_at": "2026-12-13T13:52:15Z"
+      "pushed_at": "2026-12-14T06:42:34Z",
+      "updated_at": "2026-12-14T23:27:17Z"
     },
     {
       "id": 73848752,
@@ -171,6 +160,17 @@
       "language": "Ruby",
       "pushed_at": "2026-12-04T11:31:08Z",
       "updated_at": "2026-12-10T08:04:55Z"
+    },
+    {
+      "id": 1347853946,
+      "full_name": "ultrametricai/ultrametric",
+      "html_url": "https://github.com/ultrametricai/ultrametric",
+      "description": "The open startup repo — everything a founder needs to start and run a company in the agentic era: the comprehensive founder processes from an agentic lens, open documents, situations founders might find themselves in, law that governs the business logic, startup lore, open modules, artifacts and schema.",
+      "stars": 95,
+      "forks": 14,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-14T08:15:40Z",
+      "updated_at": "2026-12-14T21:50:25Z"
     }
   ]
 }
