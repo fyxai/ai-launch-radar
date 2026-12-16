@@ -12,22 +12,22 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7044,
-      "forks": 676,
+      "stars": 7046,
+      "forks": 677,
       "language": "Rust",
-      "pushed_at": "2026-12-14T23:39:52Z",
-      "updated_at": "2026-12-16T14:57:47Z"
+      "pushed_at": "2026-12-16T22:44:34Z",
+      "updated_at": "2026-12-16T21:50:42Z"
     },
     {
       "id": 109404010,
       "full_name": "bahmutov/start-server-and-test",
       "html_url": "https://github.com/bahmutov/start-server-and-test",
       "description": "Starts server, waits for URL, then runs test command; when the tests end, shuts down server",
-      "stars": 1585,
+      "stars": 1584,
       "forks": 99,
       "language": "JavaScript",
       "pushed_at": "2026-12-14T07:19:05Z",
-      "updated_at": "2026-12-14T12:05:53Z"
+      "updated_at": "2026-12-16T22:06:26Z"
     },
     {
       "id": 1298346646,
@@ -35,10 +35,10 @@
       "html_url": "https://github.com/Kappaemme-git/codex-first-customer-finder-skill",
       "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals.",
       "stars": 1455,
-      "forks": 189,
+      "forks": 190,
       "language": "Python",
       "pushed_at": "2026-12-15T11:15:07Z",
-      "updated_at": "2026-12-16T11:31:44Z"
+      "updated_at": "2026-12-16T17:46:49Z"
     },
     {
       "id": 76633312,
@@ -46,7 +46,7 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1117,
-      "forks": 429,
+      "forks": 432,
       "language": "Unknown",
       "pushed_at": "2026-12-08T14:16:46Z",
       "updated_at": "2026-12-14T03:56:00Z"
@@ -56,11 +56,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1061,
-      "forks": 91,
+      "stars": 1065,
+      "forks": 93,
       "language": "Markdown",
       "pushed_at": "2026-12-10T19:32:50Z",
-      "updated_at": "2026-12-16T05:08:16Z"
+      "updated_at": "2026-12-16T21:33:00Z"
     },
     {
       "id": 158286982,
@@ -101,7 +101,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 313,
-      "forks": 169,
+      "forks": 170,
       "language": "JavaScript",
       "pushed_at": "2026-12-15T15:47:15Z",
       "updated_at": "2026-12-14T16:17:50Z"
@@ -169,7 +169,7 @@
       "stars": 95,
       "forks": 14,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16T15:04:31Z",
+      "pushed_at": "2026-12-16T16:49:48Z",
       "updated_at": "2026-12-14T21:50:25Z"
     }
   ]
