@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7049,
+      "stars": 7059,
       "forks": 677,
       "language": "Rust",
       "pushed_at": "2026-12-16T23:43:02Z",
-      "updated_at": "2026-12-17T02:23:04Z"
+      "updated_at": "2026-12-17T13:09:35Z"
     },
     {
       "id": 109404010,
@@ -34,11 +34,11 @@
       "full_name": "Kappaemme-git/codex-first-customer-finder-skill",
       "html_url": "https://github.com/Kappaemme-git/codex-first-customer-finder-skill",
       "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals.",
-      "stars": 1455,
+      "stars": 1458,
       "forks": 191,
       "language": "Python",
       "pushed_at": "2026-12-15T11:15:07Z",
-      "updated_at": "2026-12-16T17:46:49Z"
+      "updated_at": "2026-12-17T14:39:30Z"
     },
     {
       "id": 76633312,
@@ -46,7 +46,7 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1117,
-      "forks": 436,
+      "forks": 437,
       "language": "Unknown",
       "pushed_at": "2026-12-08T14:16:46Z",
       "updated_at": "2026-12-14T03:56:00Z"
@@ -56,11 +56,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1065,
+      "stars": 1067,
       "forks": 94,
       "language": "Markdown",
-      "pushed_at": "2026-12-10T19:32:50Z",
-      "updated_at": "2026-12-16T21:33:00Z"
+      "pushed_at": "2026-12-17T05:04:13Z",
+      "updated_at": "2026-12-17T12:30:48Z"
     },
     {
       "id": 158286982,
@@ -74,15 +74,26 @@
       "updated_at": "2026-12-16T00:38:25Z"
     },
     {
+      "id": 922299292,
+      "full_name": "FuzzyIdeas/StartupFolder",
+      "html_url": "https://github.com/FuzzyIdeas/StartupFolder",
+      "description": "Run anything at startup by placing it in a special folder",
+      "stars": 539,
+      "forks": 17,
+      "language": "Swift",
+      "pushed_at": "2026-12-17T12:47:31Z",
+      "updated_at": "2026-12-10T19:32:40Z"
+    },
+    {
       "id": 1165088446,
       "full_name": "25H/MayeNano",
       "html_url": "https://github.com/25H/MayeNano",
       "description": "Maye Nano 是一款专注于快速启动工具。我们深知效率的本质是减法而非加法，因此摒弃一切冗余，仅保留最极致的启动体验。它坚持绿色无污染设计，不产生系统垃圾，旨在为 Windows 提供一种更轻盈、更现代的操控方式。",
-      "stars": 503,
+      "stars": 504,
       "forks": 29,
       "language": "C++",
       "pushed_at": "2026-12-08T06:24:25Z",
-      "updated_at": "2026-12-16T11:08:22Z"
+      "updated_at": "2026-12-17T13:07:32Z"
     },
     {
       "id": 1311068285,
@@ -101,21 +112,10 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 312,
-      "forks": 172,
+      "forks": 175,
       "language": "JavaScript",
-      "pushed_at": "2026-12-15T15:47:15Z",
+      "pushed_at": "2026-12-17T10:05:25Z",
       "updated_at": "2026-12-17T00:16:38Z"
-    },
-    {
-      "id": 1201946559,
-      "full_name": "alchaincyf/naval-skill",
-      "html_url": "https://github.com/alchaincyf/naval-skill",
-      "description": "纳瓦尔.skill — Naval Ravikant的认知操作系统。由女娲.skill生成。",
-      "stars": 285,
-      "forks": 75,
-      "language": "Unknown",
-      "pushed_at": "2026-12-08T03:57:46Z",
-      "updated_at": "2026-12-14T05:01:37Z"
     },
     {
       "id": 1159284606,
@@ -133,11 +133,11 @@
       "full_name": "alvinunreal/awesome-submitlist",
       "html_url": "https://github.com/alvinunreal/awesome-submitlist",
       "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
-      "stars": 198,
+      "stars": 199,
       "forks": 17,
       "language": "JavaScript",
       "pushed_at": "2026-12-14T06:42:34Z",
-      "updated_at": "2026-12-15T22:52:14Z"
+      "updated_at": "2026-12-17T12:29:07Z"
     },
     {
       "id": 1179396737,
@@ -167,9 +167,9 @@
       "html_url": "https://github.com/ultrametricai/ultrametric",
       "description": "The open startup repo — everything a founder needs to start and run a company in the agentic era: the comprehensive founder processes from an agentic lens, open documents, situations founders might find themselves in, law that governs the business logic, startup lore, open modules, artifacts and schema.",
       "stars": 95,
-      "forks": 14,
+      "forks": 15,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16T16:49:48Z",
+      "pushed_at": "2026-12-17T11:15:06Z",
       "updated_at": "2026-12-14T21:50:25Z"
     }
   ]
