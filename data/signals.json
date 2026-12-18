@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7076,
-      "forks": 678,
+      "stars": 7081,
+      "forks": 679,
       "language": "Rust",
       "pushed_at": "2026-12-18T02:28:35Z",
-      "updated_at": "2026-12-18T12:29:37Z"
+      "updated_at": "2026-12-18T19:19:40Z"
     },
     {
       "id": 109404010,
@@ -56,11 +56,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1069,
+      "stars": 1070,
       "forks": 94,
       "language": "Markdown",
       "pushed_at": "2026-12-17T05:04:13Z",
-      "updated_at": "2026-12-18T12:43:59Z"
+      "updated_at": "2026-12-18T16:12:57Z"
     },
     {
       "id": 158286982,
@@ -112,9 +112,9 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 182,
+      "forks": 185,
       "language": "JavaScript",
-      "pushed_at": "2026-12-17T10:05:25Z",
+      "pushed_at": "2026-12-18T19:48:23Z",
       "updated_at": "2026-12-17T20:54:31Z"
     },
     {
