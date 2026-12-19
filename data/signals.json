@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7081,
-      "forks": 679,
+      "stars": 7087,
+      "forks": 680,
       "language": "Rust",
-      "pushed_at": "2026-12-18T02:28:35Z",
-      "updated_at": "2026-12-18T19:19:40Z"
+      "pushed_at": "2026-12-19T00:20:45Z",
+      "updated_at": "2026-12-19T03:48:32Z"
     },
     {
       "id": 109404010,
@@ -46,7 +46,7 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1117,
-      "forks": 442,
+      "forks": 441,
       "language": "Unknown",
       "pushed_at": "2026-12-08T14:16:46Z",
       "updated_at": "2026-12-14T03:56:00Z"
@@ -112,9 +112,9 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 185,
+      "forks": 186,
       "language": "JavaScript",
-      "pushed_at": "2026-12-18T19:48:23Z",
+      "pushed_at": "2026-12-18T20:47:10Z",
       "updated_at": "2026-12-17T20:54:31Z"
     },
     {
@@ -169,7 +169,7 @@
       "stars": 95,
       "forks": 16,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18T07:20:04Z",
+      "pushed_at": "2026-12-18T23:15:21Z",
       "updated_at": "2026-12-14T21:50:25Z"
     }
   ]
