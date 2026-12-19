@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7099,
+      "stars": 7101,
       "forks": 685,
       "language": "Rust",
-      "pushed_at": "2026-12-19T00:20:45Z",
-      "updated_at": "2026-12-19T17:46:20Z"
+      "pushed_at": "2026-12-19T20:09:44Z",
+      "updated_at": "2026-12-19T21:49:01Z"
     },
     {
       "id": 109404010,
@@ -70,7 +70,7 @@
       "stars": 985,
       "forks": 131,
       "language": "C#",
-      "pushed_at": "2026-12-10T17:01:02Z",
+      "pushed_at": "2026-12-19T21:32:34Z",
       "updated_at": "2026-12-19T11:42:18Z"
     },
     {
@@ -112,7 +112,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 192,
+      "forks": 194,
       "language": "JavaScript",
       "pushed_at": "2026-12-18T20:47:10Z",
       "updated_at": "2026-12-17T20:54:31Z"
