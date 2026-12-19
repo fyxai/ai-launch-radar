@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7087,
-      "forks": 680,
+      "stars": 7095,
+      "forks": 683,
       "language": "Rust",
       "pushed_at": "2026-12-19T00:20:45Z",
-      "updated_at": "2026-12-19T03:48:32Z"
+      "updated_at": "2026-12-19T13:53:45Z"
     },
     {
       "id": 109404010,
@@ -34,11 +34,11 @@
       "full_name": "Kappaemme-git/codex-first-customer-finder-skill",
       "html_url": "https://github.com/Kappaemme-git/codex-first-customer-finder-skill",
       "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals.",
-      "stars": 1464,
+      "stars": 1467,
       "forks": 192,
       "language": "Python",
       "pushed_at": "2026-12-15T11:15:07Z",
-      "updated_at": "2026-12-18T14:19:07Z"
+      "updated_at": "2026-12-19T12:10:41Z"
     },
     {
       "id": 76633312,
@@ -46,7 +46,7 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1117,
-      "forks": 441,
+      "forks": 443,
       "language": "Unknown",
       "pushed_at": "2026-12-08T14:16:46Z",
       "updated_at": "2026-12-14T03:56:00Z"
@@ -56,22 +56,22 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1070,
+      "stars": 1072,
       "forks": 94,
       "language": "Markdown",
       "pushed_at": "2026-12-17T05:04:13Z",
-      "updated_at": "2026-12-18T16:12:57Z"
+      "updated_at": "2026-12-19T13:35:54Z"
     },
     {
       "id": 158286982,
       "full_name": "maximmax42/Discord-CustomRP",
       "html_url": "https://github.com/maximmax42/Discord-CustomRP",
       "description": "Simple custom Rich Presence manager (Playing status) for Discord. Only supports Windows 7 and above. Features running on startup and minimizing to tray. Translated to multiple languages.",
-      "stars": 984,
+      "stars": 985,
       "forks": 131,
       "language": "C#",
       "pushed_at": "2026-12-10T17:01:02Z",
-      "updated_at": "2026-12-17T22:20:13Z"
+      "updated_at": "2026-12-19T11:42:18Z"
     },
     {
       "id": 922299292,
@@ -89,11 +89,11 @@
       "full_name": "25H/MayeNano",
       "html_url": "https://github.com/25H/MayeNano",
       "description": "Maye Nano 是一款专注于快速启动工具。我们深知效率的本质是减法而非加法，因此摒弃一切冗余，仅保留最极致的启动体验。它坚持绿色无污染设计，不产生系统垃圾，旨在为 Windows 提供一种更轻盈、更现代的操控方式。",
-      "stars": 506,
+      "stars": 507,
       "forks": 29,
       "language": "C++",
       "pushed_at": "2026-12-08T06:24:25Z",
-      "updated_at": "2026-12-18T08:32:00Z"
+      "updated_at": "2026-12-19T05:42:41Z"
     },
     {
       "id": 1311068285,
@@ -112,7 +112,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 186,
+      "forks": 192,
       "language": "JavaScript",
       "pushed_at": "2026-12-18T20:47:10Z",
       "updated_at": "2026-12-17T20:54:31Z"
@@ -169,7 +169,7 @@
       "stars": 95,
       "forks": 16,
       "language": "TypeScript",
-      "pushed_at": "2026-12-18T23:15:21Z",
+      "pushed_at": "2026-12-19T06:33:58Z",
       "updated_at": "2026-12-14T21:50:25Z"
     }
   ]
