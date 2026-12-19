@@ -12,22 +12,22 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7095,
-      "forks": 683,
+      "stars": 7099,
+      "forks": 685,
       "language": "Rust",
       "pushed_at": "2026-12-19T00:20:45Z",
-      "updated_at": "2026-12-19T13:53:45Z"
+      "updated_at": "2026-12-19T17:46:20Z"
     },
     {
       "id": 109404010,
       "full_name": "bahmutov/start-server-and-test",
       "html_url": "https://github.com/bahmutov/start-server-and-test",
       "description": "Starts server, waits for URL, then runs test command; when the tests end, shuts down server",
-      "stars": 1584,
+      "stars": 1585,
       "forks": 99,
       "language": "JavaScript",
       "pushed_at": "2026-12-14T07:19:05Z",
-      "updated_at": "2026-12-16T22:06:26Z"
+      "updated_at": "2026-12-19T15:02:52Z"
     },
     {
       "id": 1298346646,
@@ -56,11 +56,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1072,
+      "stars": 1073,
       "forks": 94,
       "language": "Markdown",
       "pushed_at": "2026-12-17T05:04:13Z",
-      "updated_at": "2026-12-19T13:35:54Z"
+      "updated_at": "2026-12-19T16:13:17Z"
     },
     {
       "id": 158286982,
@@ -100,11 +100,11 @@
       "full_name": "AIDevGTM/gtm-cofounder",
       "html_url": "https://github.com/AIDevGTM/gtm-cofounder",
       "description": "#1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Frankl & Czakon. MIT.",
-      "stars": 352,
+      "stars": 353,
       "forks": 32,
       "language": "Unknown",
       "pushed_at": "2026-12-15T02:04:20Z",
-      "updated_at": "2026-12-12T05:56:14Z"
+      "updated_at": "2026-12-19T17:30:54Z"
     },
     {
       "id": 72835816,
@@ -133,11 +133,11 @@
       "full_name": "alvinunreal/awesome-submitlist",
       "html_url": "https://github.com/alvinunreal/awesome-submitlist",
       "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
-      "stars": 200,
-      "forks": 17,
+      "stars": 202,
+      "forks": 18,
       "language": "JavaScript",
       "pushed_at": "2026-12-14T06:42:34Z",
-      "updated_at": "2026-12-17T18:57:33Z"
+      "updated_at": "2026-12-19T18:50:05Z"
     },
     {
       "id": 1179396737,
