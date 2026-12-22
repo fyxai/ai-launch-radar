@@ -12,11 +12,22 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7151,
+      "stars": 7159,
       "forks": 688,
       "language": "Rust",
       "pushed_at": "2026-12-21T01:14:21Z",
-      "updated_at": "2026-12-22T02:39:55Z"
+      "updated_at": "2026-12-22T18:29:20Z"
+    },
+    {
+      "id": 596620163,
+      "full_name": "NextJSTemplates/startup-nextjs",
+      "html_url": "https://github.com/NextJSTemplates/startup-nextjs",
+      "description": "Startup is free Next.js template for SaaS startups comes with all the essential pages, components, and sections you need to launch a complete business website.",
+      "stars": 1691,
+      "forks": 587,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-22T12:08:39Z",
+      "updated_at": "2026-12-21T05:59:29Z"
     },
     {
       "id": 109404010,
@@ -34,11 +45,11 @@
       "full_name": "Kappaemme-git/codex-first-customer-finder-skill",
       "html_url": "https://github.com/Kappaemme-git/codex-first-customer-finder-skill",
       "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals.",
-      "stars": 1478,
+      "stars": 1479,
       "forks": 192,
       "language": "Python",
       "pushed_at": "2026-12-15T11:15:07Z",
-      "updated_at": "2026-12-22T10:26:17Z"
+      "updated_at": "2026-12-22T13:18:09Z"
     },
     {
       "id": 76633312,
@@ -46,7 +57,7 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1118,
-      "forks": 445,
+      "forks": 446,
       "language": "Unknown",
       "pushed_at": "2026-12-08T14:16:46Z",
       "updated_at": "2026-12-20T03:48:24Z"
@@ -56,11 +67,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1077,
+      "stars": 1080,
       "forks": 96,
       "language": "Markdown",
       "pushed_at": "2026-12-22T07:08:20Z",
-      "updated_at": "2026-12-22T07:07:07Z"
+      "updated_at": "2026-12-22T18:15:13Z"
     },
     {
       "id": 158286982,
@@ -89,11 +100,11 @@
       "full_name": "AIDevGTM/gtm-cofounder",
       "html_url": "https://github.com/AIDevGTM/gtm-cofounder",
       "description": "#1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Frankl & Czakon. MIT.",
-      "stars": 353,
+      "stars": 354,
       "forks": 33,
       "language": "Unknown",
       "pushed_at": "2026-12-21T15:43:07Z",
-      "updated_at": "2026-12-19T17:30:54Z"
+      "updated_at": "2026-12-22T15:31:50Z"
     },
     {
       "id": 72835816,
@@ -101,9 +112,9 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 202,
+      "forks": 204,
       "language": "JavaScript",
-      "pushed_at": "2026-12-22T08:07:32Z",
+      "pushed_at": "2026-12-22T17:43:06Z",
       "updated_at": "2026-12-17T20:54:31Z"
     },
     {
@@ -122,11 +133,11 @@
       "full_name": "alvinunreal/awesome-submitlist",
       "html_url": "https://github.com/alvinunreal/awesome-submitlist",
       "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
-      "stars": 202,
+      "stars": 203,
       "forks": 18,
       "language": "JavaScript",
       "pushed_at": "2026-12-21T06:32:26Z",
-      "updated_at": "2026-12-19T18:50:05Z"
+      "updated_at": "2026-12-22T14:10:20Z"
     },
     {
       "id": 1179396737,
@@ -160,17 +171,6 @@
       "language": "TypeScript",
       "pushed_at": "2026-12-22T06:20:05Z",
       "updated_at": "2026-12-14T21:50:25Z"
-    },
-    {
-      "id": 28210613,
-      "full_name": "brikis98/hello-startup-site",
-      "html_url": "https://github.com/brikis98/hello-startup-site",
-      "description": "The website and mobile app for the book \"Hello, Startup\" by Yevgeniy Brikman",
-      "stars": 92,
-      "forks": 28,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-22T01:38:16Z",
-      "updated_at": "2026-10-30T19:06:38Z"
     }
   ]
 }
