@@ -5,18 +5,18 @@
     "type": "github-search",
     "query": "topic:startup stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 113,
+  "total_found": 112,
   "items": [
     {
       "id": 1092407718,
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7171,
-      "forks": 688,
+      "stars": 7175,
+      "forks": 687,
       "language": "Rust",
       "pushed_at": "2026-12-23T05:51:39Z",
-      "updated_at": "2026-12-23T17:13:09Z"
+      "updated_at": "2026-12-23T23:25:48Z"
     },
     {
       "id": 596620163,
@@ -52,37 +52,26 @@
       "updated_at": "2026-12-23T16:04:44Z"
     },
     {
-      "id": 76633312,
-      "full_name": "Ibexoft/awesome-startup-tools-list",
-      "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
-      "description": "List of all tools startups should use.",
-      "stars": 1118,
-      "forks": 448,
-      "language": "Unknown",
-      "pushed_at": "2026-12-08T14:16:46Z",
-      "updated_at": "2026-12-20T03:48:24Z"
-    },
-    {
       "id": 1178027836,
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1088,
+      "stars": 1089,
       "forks": 96,
       "language": "Markdown",
       "pushed_at": "2026-12-22T07:08:20Z",
-      "updated_at": "2026-12-23T16:09:46Z"
+      "updated_at": "2026-12-23T19:12:51Z"
     },
     {
       "id": 158286982,
       "full_name": "maximmax42/Discord-CustomRP",
       "html_url": "https://github.com/maximmax42/Discord-CustomRP",
       "description": "Simple custom Rich Presence manager (Playing status) for Discord. Only supports Windows 7 and above. Features running on startup and minimizing to tray. Translated to multiple languages.",
-      "stars": 985,
+      "stars": 986,
       "forks": 131,
       "language": "C#",
       "pushed_at": "2026-12-19T21:32:34Z",
-      "updated_at": "2026-12-19T11:42:18Z"
+      "updated_at": "2026-12-23T21:03:45Z"
     },
     {
       "id": 922299292,
@@ -112,7 +101,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 209,
+      "forks": 210,
       "language": "JavaScript",
       "pushed_at": "2026-12-22T19:07:21Z",
       "updated_at": "2026-12-17T20:54:31Z"
@@ -133,22 +122,22 @@
       "full_name": "alvinunreal/awesome-submitlist",
       "html_url": "https://github.com/alvinunreal/awesome-submitlist",
       "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
-      "stars": 204,
+      "stars": 203,
       "forks": 19,
       "language": "JavaScript",
       "pushed_at": "2026-12-21T06:32:26Z",
-      "updated_at": "2026-12-23T05:47:20Z"
+      "updated_at": "2026-12-23T23:16:51Z"
     },
     {
       "id": 1179396737,
       "full_name": "doanbactam/awesome-builder-programs",
       "html_url": "https://github.com/doanbactam/awesome-builder-programs",
       "description": "A curated list of programs, credits, grants, and perks for students, startups, and open-source builders.",
-      "stars": 171,
+      "stars": 173,
       "forks": 29,
       "language": "Unknown",
       "pushed_at": "2026-12-16T03:37:49Z",
-      "updated_at": "2026-12-20T00:58:56Z"
+      "updated_at": "2026-12-23T20:34:14Z"
     },
     {
       "id": 73848752,
@@ -160,6 +149,17 @@
       "language": "R",
       "pushed_at": "2026-12-13T20:51:55Z",
       "updated_at": "2026-12-15T16:29:41Z"
+    },
+    {
+      "id": 1271631213,
+      "full_name": "cofoundy/brand-skills",
+      "html_url": "https://github.com/cofoundy/brand-skills",
+      "description": "Open-source brand skills that turn an idea into a real brand — name, identity, voice & brand book — without leaving your AI agent. Works in Claude Code, Cursor & 70+ agents.",
+      "stars": 122,
+      "forks": 17,
+      "language": "Python",
+      "pushed_at": "2026-12-23T23:54:57Z",
+      "updated_at": "2026-12-23T22:34:59Z"
     },
     {
       "id": 1347853946,
