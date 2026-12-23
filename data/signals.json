@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7162,
+      "stars": 7169,
       "forks": 688,
       "language": "Rust",
-      "pushed_at": "2026-12-22T23:10:36Z",
-      "updated_at": "2026-12-22T23:18:56Z"
+      "pushed_at": "2026-12-23T05:51:39Z",
+      "updated_at": "2026-12-23T10:47:51Z"
     },
     {
       "id": 596620163,
@@ -45,11 +45,11 @@
       "full_name": "Kappaemme-git/codex-first-customer-finder-skill",
       "html_url": "https://github.com/Kappaemme-git/codex-first-customer-finder-skill",
       "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals.",
-      "stars": 1482,
+      "stars": 1483,
       "forks": 192,
       "language": "Python",
       "pushed_at": "2026-12-15T11:15:07Z",
-      "updated_at": "2026-12-22T23:19:50Z"
+      "updated_at": "2026-12-23T06:52:01Z"
     },
     {
       "id": 76633312,
@@ -57,7 +57,7 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1118,
-      "forks": 447,
+      "forks": 448,
       "language": "Unknown",
       "pushed_at": "2026-12-08T14:16:46Z",
       "updated_at": "2026-12-20T03:48:24Z"
@@ -67,11 +67,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1082,
+      "stars": 1087,
       "forks": 96,
       "language": "Markdown",
       "pushed_at": "2026-12-22T07:08:20Z",
-      "updated_at": "2026-12-22T21:23:46Z"
+      "updated_at": "2026-12-23T06:12:53Z"
     },
     {
       "id": 158286982,
@@ -92,7 +92,7 @@
       "stars": 539,
       "forks": 17,
       "language": "Swift",
-      "pushed_at": "2026-12-17T12:47:31Z",
+      "pushed_at": "2026-12-23T07:41:26Z",
       "updated_at": "2026-12-10T19:32:40Z"
     },
     {
@@ -112,7 +112,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 204,
+      "forks": 207,
       "language": "JavaScript",
       "pushed_at": "2026-12-22T19:07:21Z",
       "updated_at": "2026-12-17T20:54:31Z"
@@ -133,11 +133,11 @@
       "full_name": "alvinunreal/awesome-submitlist",
       "html_url": "https://github.com/alvinunreal/awesome-submitlist",
       "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
-      "stars": 203,
-      "forks": 18,
+      "stars": 204,
+      "forks": 19,
       "language": "JavaScript",
       "pushed_at": "2026-12-21T06:32:26Z",
-      "updated_at": "2026-12-22T14:10:20Z"
+      "updated_at": "2026-12-23T05:47:20Z"
     },
     {
       "id": 1179396737,
@@ -169,7 +169,7 @@
       "stars": 95,
       "forks": 16,
       "language": "TypeScript",
-      "pushed_at": "2026-12-22T06:20:05Z",
+      "pushed_at": "2026-12-23T07:20:35Z",
       "updated_at": "2026-12-14T21:50:25Z"
     }
   ]
