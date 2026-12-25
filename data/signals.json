@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7189,
+      "stars": 7192,
       "forks": 687,
       "language": "Rust",
       "pushed_at": "2026-12-24T03:15:52Z",
-      "updated_at": "2026-12-24T20:17:59Z"
+      "updated_at": "2026-12-25T03:15:24Z"
     },
     {
       "id": 596620163,
@@ -45,33 +45,33 @@
       "full_name": "Kappaemme-git/codex-first-customer-finder-skill",
       "html_url": "https://github.com/Kappaemme-git/codex-first-customer-finder-skill",
       "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals.",
-      "stars": 1488,
-      "forks": 192,
+      "stars": 1489,
+      "forks": 193,
       "language": "Python",
       "pushed_at": "2026-12-15T11:15:07Z",
-      "updated_at": "2026-12-24T10:55:59Z"
+      "updated_at": "2026-12-25T03:38:28Z"
     },
     {
       "id": 1178027836,
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1091,
+      "stars": 1092,
       "forks": 96,
       "language": "Markdown",
       "pushed_at": "2026-12-22T07:08:20Z",
-      "updated_at": "2026-12-24T13:02:41Z"
+      "updated_at": "2026-12-24T21:39:56Z"
     },
     {
       "id": 158286982,
       "full_name": "maximmax42/Discord-CustomRP",
       "html_url": "https://github.com/maximmax42/Discord-CustomRP",
       "description": "Simple custom Rich Presence manager (Playing status) for Discord. Only supports Windows 7 and above. Features running on startup and minimizing to tray. Translated to multiple languages.",
-      "stars": 987,
+      "stars": 988,
       "forks": 131,
       "language": "C#",
       "pushed_at": "2026-12-19T21:32:34Z",
-      "updated_at": "2026-12-24T18:08:21Z"
+      "updated_at": "2026-12-25T03:06:53Z"
     },
     {
       "id": 922299292,
@@ -101,7 +101,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 216,
+      "forks": 219,
       "language": "JavaScript",
       "pushed_at": "2026-12-22T19:07:21Z",
       "updated_at": "2026-12-17T20:54:31Z"
@@ -162,15 +162,15 @@
       "updated_at": "2026-12-24T15:06:33Z"
     },
     {
-      "id": 1347853946,
-      "full_name": "ultrametricai/ultrametric",
-      "html_url": "https://github.com/ultrametricai/ultrametric",
-      "description": "The open startup repo — everything a founder needs to start and run a company in the agentic era: the comprehensive founder processes from an agentic lens, open documents, situations founders might find themselves in, law that governs the business logic, startup lore, open modules, artifacts and schema.",
-      "stars": 95,
-      "forks": 16,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-24T06:20:35Z",
-      "updated_at": "2026-12-14T21:50:25Z"
+      "id": 308613525,
+      "full_name": "alec-c4/kickstart",
+      "html_url": "https://github.com/alec-c4/kickstart",
+      "description": "Ruby on Rails application templates",
+      "stars": 105,
+      "forks": 7,
+      "language": "Ruby",
+      "pushed_at": "2026-12-24T21:55:40Z",
+      "updated_at": "2026-12-10T08:04:55Z"
     }
   ]
 }
