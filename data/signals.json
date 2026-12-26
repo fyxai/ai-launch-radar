@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7204,
+      "stars": 7210,
       "forks": 692,
       "language": "Rust",
       "pushed_at": "2026-12-24T03:15:52Z",
-      "updated_at": "2026-12-25T20:59:34Z"
+      "updated_at": "2026-12-26T04:26:47Z"
     },
     {
       "id": 596620163,
@@ -45,22 +45,22 @@
       "full_name": "Kappaemme-git/codex-first-customer-finder-skill",
       "html_url": "https://github.com/Kappaemme-git/codex-first-customer-finder-skill",
       "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals.",
-      "stars": 1492,
+      "stars": 1493,
       "forks": 193,
       "language": "Python",
       "pushed_at": "2026-12-15T11:15:07Z",
-      "updated_at": "2026-12-25T20:31:34Z"
+      "updated_at": "2026-12-26T01:17:31Z"
     },
     {
       "id": 1178027836,
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1096,
+      "stars": 1097,
       "forks": 96,
       "language": "Markdown",
       "pushed_at": "2026-12-22T07:08:20Z",
-      "updated_at": "2026-12-25T18:21:45Z"
+      "updated_at": "2026-12-26T00:40:04Z"
     },
     {
       "id": 158286982,
@@ -68,7 +68,7 @@
       "html_url": "https://github.com/maximmax42/Discord-CustomRP",
       "description": "Simple custom Rich Presence manager (Playing status) for Discord. Only supports Windows 7 and above. Features running on startup and minimizing to tray. Translated to multiple languages.",
       "stars": 988,
-      "forks": 131,
+      "forks": 132,
       "language": "C#",
       "pushed_at": "2026-12-19T21:32:34Z",
       "updated_at": "2026-12-25T03:06:53Z"
@@ -101,7 +101,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 221,
+      "forks": 222,
       "language": "JavaScript",
       "pushed_at": "2026-12-22T19:07:21Z",
       "updated_at": "2026-12-17T20:54:31Z"
@@ -155,11 +155,11 @@
       "full_name": "cofoundy/brand-skills",
       "html_url": "https://github.com/cofoundy/brand-skills",
       "description": "Open-source brand skills that turn an idea into a real brand — name, identity, voice & brand book — without leaving your AI agent. Works in Claude Code, Cursor & 70+ agents.",
-      "stars": 124,
+      "stars": 125,
       "forks": 18,
       "language": "Python",
       "pushed_at": "2026-12-24T00:44:56Z",
-      "updated_at": "2026-12-24T15:06:33Z"
+      "updated_at": "2026-12-26T03:19:43Z"
     },
     {
       "id": 308613525,
