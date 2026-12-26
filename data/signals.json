@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7210,
+      "stars": 7216,
       "forks": 692,
       "language": "Rust",
       "pushed_at": "2026-12-24T03:15:52Z",
-      "updated_at": "2026-12-26T04:26:47Z"
+      "updated_at": "2026-12-26T13:38:47Z"
     },
     {
       "id": 596620163,
@@ -41,26 +41,26 @@
       "updated_at": "2026-12-19T15:02:52Z"
     },
     {
-      "id": 1298346646,
-      "full_name": "Kappaemme-git/codex-first-customer-finder-skill",
-      "html_url": "https://github.com/Kappaemme-git/codex-first-customer-finder-skill",
-      "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals.",
-      "stars": 1493,
-      "forks": 193,
-      "language": "Python",
-      "pushed_at": "2026-12-15T11:15:07Z",
-      "updated_at": "2026-12-26T01:17:31Z"
+      "id": 76633312,
+      "full_name": "Ibexoft/awesome-startup-tools-list",
+      "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
+      "description": "List of all tools startups should use.",
+      "stars": 1118,
+      "forks": 457,
+      "language": "Unknown",
+      "pushed_at": "2026-12-26T08:07:19Z",
+      "updated_at": "2026-12-20T03:48:24Z"
     },
     {
       "id": 1178027836,
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1097,
-      "forks": 96,
+      "stars": 1099,
+      "forks": 97,
       "language": "Markdown",
       "pushed_at": "2026-12-22T07:08:20Z",
-      "updated_at": "2026-12-26T00:40:04Z"
+      "updated_at": "2026-12-26T14:20:06Z"
     },
     {
       "id": 158286982,
@@ -85,15 +85,26 @@
       "updated_at": "2026-12-10T19:32:40Z"
     },
     {
+      "id": 1165088446,
+      "full_name": "25H/MayeNano",
+      "html_url": "https://github.com/25H/MayeNano",
+      "description": "Maye Nano 是一款专注于快速启动工具。我们深知效率的本质是减法而非加法，因此摒弃一切冗余，仅保留最极致的启动体验。它坚持绿色无污染设计，不产生系统垃圾，旨在为 Windows 提供一种更轻盈、更现代的操控方式。",
+      "stars": 515,
+      "forks": 28,
+      "language": "C++",
+      "pushed_at": "2026-12-26T06:55:55Z",
+      "updated_at": "2026-12-26T14:18:03Z"
+    },
+    {
       "id": 1311068285,
       "full_name": "AIDevGTM/gtm-cofounder",
       "html_url": "https://github.com/AIDevGTM/gtm-cofounder",
       "description": "#1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Frankl & Czakon. MIT.",
-      "stars": 356,
+      "stars": 357,
       "forks": 33,
       "language": "Unknown",
       "pushed_at": "2026-12-21T15:43:07Z",
-      "updated_at": "2026-12-25T20:06:43Z"
+      "updated_at": "2026-12-26T12:37:53Z"
     },
     {
       "id": 72835816,
@@ -112,7 +123,7 @@
       "html_url": "https://github.com/zupcode-com/awesome-free-services-for-your-next-startup-or-saas",
       "description": "Build your next startup for FREE with services ranging from website design, app development, idea validation, user testing, saas feedback, seo audit, marketing hacks, growth consulting, fundraising help and many more services! by people from various subreddits. This list is curated manually and updated every week",
       "stars": 233,
-      "forks": 31,
+      "forks": 32,
       "language": "Unknown",
       "pushed_at": "2026-12-21T10:46:59Z",
       "updated_at": "2026-12-24T19:27:08Z"
@@ -133,44 +144,33 @@
       "full_name": "doanbactam/awesome-builder-programs",
       "html_url": "https://github.com/doanbactam/awesome-builder-programs",
       "description": "A curated list of programs, credits, grants, and perks for students, startups, and open-source builders.",
-      "stars": 173,
-      "forks": 29,
+      "stars": 174,
+      "forks": 30,
       "language": "Unknown",
       "pushed_at": "2026-12-24T03:18:21Z",
-      "updated_at": "2026-12-23T20:34:14Z"
-    },
-    {
-      "id": 73848752,
-      "full_name": "HenrikBengtsson/startup",
-      "html_url": "https://github.com/HenrikBengtsson/startup",
-      "description": ":wrench: R package: startup - Friendly R Startup Configuration",
-      "stars": 169,
-      "forks": 6,
-      "language": "R",
-      "pushed_at": "2026-12-13T20:51:55Z",
-      "updated_at": "2026-12-15T16:29:41Z"
+      "updated_at": "2026-12-26T14:13:10Z"
     },
     {
       "id": 1271631213,
       "full_name": "cofoundy/brand-skills",
       "html_url": "https://github.com/cofoundy/brand-skills",
       "description": "Open-source brand skills that turn an idea into a real brand — name, identity, voice & brand book — without leaving your AI agent. Works in Claude Code, Cursor & 70+ agents.",
-      "stars": 125,
+      "stars": 126,
       "forks": 18,
       "language": "Python",
       "pushed_at": "2026-12-24T00:44:56Z",
-      "updated_at": "2026-12-26T03:19:43Z"
+      "updated_at": "2026-12-26T10:23:23Z"
     },
     {
       "id": 308613525,
       "full_name": "alec-c4/kickstart",
       "html_url": "https://github.com/alec-c4/kickstart",
       "description": "Ruby on Rails application templates",
-      "stars": 105,
+      "stars": 106,
       "forks": 7,
       "language": "Ruby",
       "pushed_at": "2026-12-24T21:55:40Z",
-      "updated_at": "2026-12-10T08:04:55Z"
+      "updated_at": "2026-12-26T07:00:00Z"
     }
   ]
 }
