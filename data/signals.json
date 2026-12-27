@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7227,
-      "forks": 696,
+      "stars": 7231,
+      "forks": 697,
       "language": "Rust",
       "pushed_at": "2026-12-24T03:15:52Z",
-      "updated_at": "2026-12-27T14:55:57Z"
+      "updated_at": "2026-12-27T20:05:11Z"
     },
     {
       "id": 596620163,
@@ -46,7 +46,7 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1119,
-      "forks": 459,
+      "forks": 460,
       "language": "Unknown",
       "pushed_at": "2026-12-26T08:07:19Z",
       "updated_at": "2026-12-27T10:31:26Z"
@@ -56,22 +56,22 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1100,
+      "stars": 1101,
       "forks": 97,
       "language": "Markdown",
       "pushed_at": "2026-12-22T07:08:20Z",
-      "updated_at": "2026-12-27T04:15:59Z"
+      "updated_at": "2026-12-27T15:44:21Z"
     },
     {
-      "id": 158286982,
-      "full_name": "maximmax42/Discord-CustomRP",
-      "html_url": "https://github.com/maximmax42/Discord-CustomRP",
-      "description": "Simple custom Rich Presence manager (Playing status) for Discord. Only supports Windows 7 and above. Features running on startup and minimizing to tray. Translated to multiple languages.",
-      "stars": 988,
-      "forks": 132,
-      "language": "C#",
-      "pushed_at": "2026-12-19T21:32:34Z",
-      "updated_at": "2026-12-25T03:06:53Z"
+      "id": 233135728,
+      "full_name": "dstein64/vim-startuptime",
+      "html_url": "https://github.com/dstein64/vim-startuptime",
+      "description": "A plugin for viewing Vim and Neovim startup event timing information.",
+      "stars": 666,
+      "forks": 11,
+      "language": "Vim Script",
+      "pushed_at": "2026-12-27T17:49:24Z",
+      "updated_at": "2026-12-22T03:42:53Z"
     },
     {
       "id": 922299292,
@@ -112,7 +112,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 224,
+      "forks": 225,
       "language": "JavaScript",
       "pushed_at": "2026-12-22T19:07:21Z",
       "updated_at": "2026-12-17T20:54:31Z"
@@ -155,11 +155,11 @@
       "full_name": "cofoundy/brand-skills",
       "html_url": "https://github.com/cofoundy/brand-skills",
       "description": "Open-source brand skills that turn an idea into a real brand — name, identity, voice & brand book — without leaving your AI agent. Works in Claude Code, Cursor & 70+ agents.",
-      "stars": 127,
+      "stars": 128,
       "forks": 18,
       "language": "Python",
-      "pushed_at": "2026-12-24T00:44:56Z",
-      "updated_at": "2026-12-26T22:49:01Z"
+      "pushed_at": "2026-12-27T18:37:06Z",
+      "updated_at": "2026-12-27T16:03:29Z"
     },
     {
       "id": 308613525,
