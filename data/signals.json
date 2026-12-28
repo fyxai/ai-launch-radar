@@ -8,15 +8,26 @@
   "total_found": 112,
   "items": [
     {
+      "id": 986349490,
+      "full_name": "EdoStra/Marketing-for-Founders",
+      "html_url": "https://github.com/EdoStra/Marketing-for-Founders",
+      "description": "Practical marketing resources to get the first 10 / 100 / 1000 users for your SaaS / App / Startup",
+      "stars": 7424,
+      "forks": 709,
+      "language": "Unknown",
+      "pushed_at": "2026-12-28T14:39:46Z",
+      "updated_at": "2026-12-28T15:20:58Z"
+    },
+    {
       "id": 1092407718,
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7241,
-      "forks": 698,
+      "stars": 7244,
+      "forks": 700,
       "language": "Rust",
-      "pushed_at": "2026-12-24T03:15:52Z",
-      "updated_at": "2026-12-28T04:50:39Z"
+      "pushed_at": "2026-12-28T07:07:57Z",
+      "updated_at": "2026-12-28T11:26:34Z"
     },
     {
       "id": 596620163,
@@ -37,7 +48,7 @@
       "stars": 1585,
       "forks": 99,
       "language": "JavaScript",
-      "pushed_at": "2026-12-21T07:10:29Z",
+      "pushed_at": "2026-12-28T08:43:48Z",
       "updated_at": "2026-12-19T15:02:52Z"
     },
     {
@@ -46,9 +57,9 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1119,
-      "forks": 461,
+      "forks": 464,
       "language": "Unknown",
-      "pushed_at": "2026-12-26T08:07:19Z",
+      "pushed_at": "2026-12-28T08:06:25Z",
       "updated_at": "2026-12-27T10:31:26Z"
     },
     {
@@ -56,11 +67,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1102,
+      "stars": 1104,
       "forks": 99,
       "language": "Markdown",
       "pushed_at": "2026-12-22T07:08:20Z",
-      "updated_at": "2026-12-28T02:50:45Z"
+      "updated_at": "2026-12-28T10:38:29Z"
     },
     {
       "id": 233135728,
@@ -79,9 +90,9 @@
       "html_url": "https://github.com/FuzzyIdeas/StartupFolder",
       "description": "Run anything at startup by placing it in a special folder",
       "stars": 540,
-      "forks": 17,
+      "forks": 18,
       "language": "Swift",
-      "pushed_at": "2026-12-23T07:41:26Z",
+      "pushed_at": "2026-12-28T15:08:10Z",
       "updated_at": "2026-12-27T09:58:41Z"
     },
     {
@@ -89,11 +100,11 @@
       "full_name": "25H/MayeNano",
       "html_url": "https://github.com/25H/MayeNano",
       "description": "Maye Nano 是一款专注于快速启动工具。我们深知效率的本质是减法而非加法，因此摒弃一切冗余，仅保留最极致的启动体验。它坚持绿色无污染设计，不产生系统垃圾，旨在为 Windows 提供一种更轻盈、更现代的操控方式。",
-      "stars": 515,
+      "stars": 517,
       "forks": 28,
       "language": "C++",
       "pushed_at": "2026-12-27T07:19:53Z",
-      "updated_at": "2026-12-26T14:18:03Z"
+      "updated_at": "2026-12-28T09:19:59Z"
     },
     {
       "id": 1311068285,
@@ -103,7 +114,7 @@
       "stars": 358,
       "forks": 33,
       "language": "Unknown",
-      "pushed_at": "2026-12-21T15:43:07Z",
+      "pushed_at": "2026-12-28T16:54:33Z",
       "updated_at": "2026-12-27T23:00:28Z"
     },
     {
@@ -112,7 +123,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 229,
+      "forks": 233,
       "language": "JavaScript",
       "pushed_at": "2026-12-22T19:07:21Z",
       "updated_at": "2026-12-17T20:54:31Z"
@@ -125,7 +136,7 @@
       "stars": 233,
       "forks": 32,
       "language": "Unknown",
-      "pushed_at": "2026-12-21T10:46:59Z",
+      "pushed_at": "2026-12-28T07:54:04Z",
       "updated_at": "2026-12-24T19:27:08Z"
     },
     {
@@ -136,7 +147,7 @@
       "stars": 202,
       "forks": 16,
       "language": "JavaScript",
-      "pushed_at": "2026-12-24T19:37:58Z",
+      "pushed_at": "2026-12-28T06:34:04Z",
       "updated_at": "2026-12-27T12:16:55Z"
     },
     {
@@ -147,7 +158,7 @@
       "stars": 174,
       "forks": 30,
       "language": "Unknown",
-      "pushed_at": "2026-12-24T03:18:21Z",
+      "pushed_at": "2026-12-28T07:26:29Z",
       "updated_at": "2026-12-26T14:13:10Z"
     },
     {
@@ -155,22 +166,11 @@
       "full_name": "cofoundy/brand-skills",
       "html_url": "https://github.com/cofoundy/brand-skills",
       "description": "Open-source brand skills that turn an idea into a real brand — name, identity, voice & brand book — without leaving your AI agent. Works in Claude Code, Cursor & 70+ agents.",
-      "stars": 128,
+      "stars": 129,
       "forks": 18,
       "language": "Python",
       "pushed_at": "2026-12-27T18:37:06Z",
-      "updated_at": "2026-12-27T16:03:29Z"
-    },
-    {
-      "id": 308613525,
-      "full_name": "alec-c4/kickstart",
-      "html_url": "https://github.com/alec-c4/kickstart",
-      "description": "Ruby on Rails application templates",
-      "stars": 106,
-      "forks": 7,
-      "language": "Ruby",
-      "pushed_at": "2026-12-24T21:55:40Z",
-      "updated_at": "2026-12-26T07:00:00Z"
+      "updated_at": "2026-12-28T14:06:58Z"
     }
   ]
 }
