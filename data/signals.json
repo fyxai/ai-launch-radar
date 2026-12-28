@@ -12,11 +12,11 @@
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7231,
-      "forks": 697,
+      "stars": 7241,
+      "forks": 698,
       "language": "Rust",
       "pushed_at": "2026-12-24T03:15:52Z",
-      "updated_at": "2026-12-27T20:05:11Z"
+      "updated_at": "2026-12-28T04:50:39Z"
     },
     {
       "id": 596620163,
@@ -46,7 +46,7 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1119,
-      "forks": 460,
+      "forks": 461,
       "language": "Unknown",
       "pushed_at": "2026-12-26T08:07:19Z",
       "updated_at": "2026-12-27T10:31:26Z"
@@ -56,11 +56,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1101,
-      "forks": 97,
+      "stars": 1102,
+      "forks": 99,
       "language": "Markdown",
       "pushed_at": "2026-12-22T07:08:20Z",
-      "updated_at": "2026-12-27T15:44:21Z"
+      "updated_at": "2026-12-28T02:50:45Z"
     },
     {
       "id": 233135728,
@@ -70,7 +70,7 @@
       "stars": 666,
       "forks": 11,
       "language": "Vim Script",
-      "pushed_at": "2026-12-27T17:49:24Z",
+      "pushed_at": "2026-12-28T04:49:19Z",
       "updated_at": "2026-12-22T03:42:53Z"
     },
     {
@@ -100,11 +100,11 @@
       "full_name": "AIDevGTM/gtm-cofounder",
       "html_url": "https://github.com/AIDevGTM/gtm-cofounder",
       "description": "#1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Frankl & Czakon. MIT.",
-      "stars": 357,
+      "stars": 358,
       "forks": 33,
       "language": "Unknown",
       "pushed_at": "2026-12-21T15:43:07Z",
-      "updated_at": "2026-12-26T12:37:53Z"
+      "updated_at": "2026-12-27T23:00:28Z"
     },
     {
       "id": 72835816,
@@ -112,7 +112,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 225,
+      "forks": 229,
       "language": "JavaScript",
       "pushed_at": "2026-12-22T19:07:21Z",
       "updated_at": "2026-12-17T20:54:31Z"
