@@ -16,18 +16,18 @@
       "forks": 709,
       "language": "Unknown",
       "pushed_at": "2026-12-28T14:39:46Z",
-      "updated_at": "2026-12-28T15:20:58Z"
+      "updated_at": "2026-12-29T01:43:20Z"
     },
     {
       "id": 1092407718,
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7244,
-      "forks": 700,
+      "stars": 7256,
+      "forks": 703,
       "language": "Rust",
-      "pushed_at": "2026-12-28T07:07:57Z",
-      "updated_at": "2026-12-28T11:26:34Z"
+      "pushed_at": "2026-12-29T01:52:07Z",
+      "updated_at": "2026-12-29T00:55:29Z"
     },
     {
       "id": 596620163,
@@ -46,7 +46,7 @@
       "html_url": "https://github.com/bahmutov/start-server-and-test",
       "description": "Starts server, waits for URL, then runs test command; when the tests end, shuts down server",
       "stars": 1585,
-      "forks": 99,
+      "forks": 100,
       "language": "JavaScript",
       "pushed_at": "2026-12-28T08:43:48Z",
       "updated_at": "2026-12-19T15:02:52Z"
@@ -67,11 +67,11 @@
       "full_name": "emotixco/claude-skills-founder",
       "html_url": "https://github.com/emotixco/claude-skills-founder",
       "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1104,
+      "stars": 1106,
       "forks": 99,
       "language": "Markdown",
       "pushed_at": "2026-12-22T07:08:20Z",
-      "updated_at": "2026-12-28T10:38:29Z"
+      "updated_at": "2026-12-28T23:35:56Z"
     },
     {
       "id": 233135728,
@@ -89,11 +89,11 @@
       "full_name": "FuzzyIdeas/StartupFolder",
       "html_url": "https://github.com/FuzzyIdeas/StartupFolder",
       "description": "Run anything at startup by placing it in a special folder",
-      "stars": 540,
+      "stars": 541,
       "forks": 18,
       "language": "Swift",
       "pushed_at": "2026-12-28T15:08:10Z",
-      "updated_at": "2026-12-27T09:58:41Z"
+      "updated_at": "2026-12-28T21:42:47Z"
     },
     {
       "id": 1165088446,
@@ -111,11 +111,11 @@
       "full_name": "AIDevGTM/gtm-cofounder",
       "html_url": "https://github.com/AIDevGTM/gtm-cofounder",
       "description": "#1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Frankl & Czakon. MIT.",
-      "stars": 358,
+      "stars": 359,
       "forks": 33,
       "language": "Unknown",
       "pushed_at": "2026-12-28T16:54:33Z",
-      "updated_at": "2026-12-27T23:00:28Z"
+      "updated_at": "2026-12-28T19:37:51Z"
     },
     {
       "id": 72835816,
@@ -123,7 +123,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 233,
+      "forks": 234,
       "language": "JavaScript",
       "pushed_at": "2026-12-22T19:07:21Z",
       "updated_at": "2026-12-17T20:54:31Z"
@@ -156,7 +156,7 @@
       "html_url": "https://github.com/doanbactam/awesome-builder-programs",
       "description": "A curated list of programs, credits, grants, and perks for students, startups, and open-source builders.",
       "stars": 174,
-      "forks": 30,
+      "forks": 31,
       "language": "Unknown",
       "pushed_at": "2026-12-28T07:26:29Z",
       "updated_at": "2026-12-26T14:13:10Z"
