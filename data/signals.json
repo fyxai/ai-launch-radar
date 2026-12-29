@@ -12,22 +12,22 @@
       "full_name": "EdoStra/Marketing-for-Founders",
       "html_url": "https://github.com/EdoStra/Marketing-for-Founders",
       "description": "Practical marketing resources to get the first 10 / 100 / 1000 users for your SaaS / App / Startup",
-      "stars": 7425,
+      "stars": 7429,
       "forks": 710,
       "language": "Unknown",
       "pushed_at": "2026-12-28T14:39:46Z",
-      "updated_at": "2026-12-29T06:40:12Z"
+      "updated_at": "2026-12-29T19:45:30Z"
     },
     {
       "id": 1092407718,
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7261,
-      "forks": 703,
+      "stars": 7272,
+      "forks": 702,
       "language": "Rust",
-      "pushed_at": "2026-12-29T04:21:08Z",
-      "updated_at": "2026-12-29T10:14:33Z"
+      "pushed_at": "2026-12-29T15:17:12Z",
+      "updated_at": "2026-12-29T18:57:21Z"
     },
     {
       "id": 596620163,
@@ -39,6 +39,17 @@
       "language": "TypeScript",
       "pushed_at": "2026-12-22T12:08:39Z",
       "updated_at": "2026-12-24T08:00:15Z"
+    },
+    {
+      "id": 69400040,
+      "full_name": "tableau/TabPy",
+      "html_url": "https://github.com/tableau/TabPy",
+      "description": "Execute Python code on the fly and display results in Tableau visualizations:",
+      "stars": 1655,
+      "forks": 614,
+      "language": "Python",
+      "pushed_at": "2026-12-28T18:09:13Z",
+      "updated_at": "2026-12-29T16:00:55Z"
     },
     {
       "id": 109404010,
@@ -56,22 +67,11 @@
       "full_name": "Ibexoft/awesome-startup-tools-list",
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
-      "stars": 1119,
-      "forks": 469,
+      "stars": 1120,
+      "forks": 470,
       "language": "Unknown",
       "pushed_at": "2026-12-28T08:06:25Z",
-      "updated_at": "2026-12-27T10:31:26Z"
-    },
-    {
-      "id": 1178027836,
-      "full_name": "emotixco/claude-skills-founder",
-      "html_url": "https://github.com/emotixco/claude-skills-founder",
-      "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 1106,
-      "forks": 99,
-      "language": "Markdown",
-      "pushed_at": "2026-12-22T07:08:20Z",
-      "updated_at": "2026-12-28T23:35:56Z"
+      "updated_at": "2026-12-29T13:13:27Z"
     },
     {
       "id": 233135728,
@@ -100,11 +100,11 @@
       "full_name": "25H/MayeNano",
       "html_url": "https://github.com/25H/MayeNano",
       "description": "Maye Nano 是一款专注于快速启动工具。我们深知效率的本质是减法而非加法，因此摒弃一切冗余，仅保留最极致的启动体验。它坚持绿色无污染设计，不产生系统垃圾，旨在为 Windows 提供一种更轻盈、更现代的操控方式。",
-      "stars": 517,
+      "stars": 518,
       "forks": 28,
       "language": "C++",
       "pushed_at": "2026-12-27T07:19:53Z",
-      "updated_at": "2026-12-28T09:19:59Z"
+      "updated_at": "2026-12-29T13:35:03Z"
     },
     {
       "id": 1311068285,
@@ -123,7 +123,7 @@
       "html_url": "https://github.com/pegaltier/awesome-utils-dev",
       "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
       "stars": 311,
-      "forks": 236,
+      "forks": 237,
       "language": "JavaScript",
       "pushed_at": "2026-12-22T19:07:21Z",
       "updated_at": "2026-12-17T20:54:31Z"
@@ -144,11 +144,11 @@
       "full_name": "alvinunreal/awesome-submitlist",
       "html_url": "https://github.com/alvinunreal/awesome-submitlist",
       "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
-      "stars": 202,
+      "stars": 205,
       "forks": 16,
       "language": "JavaScript",
       "pushed_at": "2026-12-28T06:34:04Z",
-      "updated_at": "2026-12-27T12:16:55Z"
+      "updated_at": "2026-12-29T19:59:59Z"
     },
     {
       "id": 1179396737,
@@ -156,7 +156,7 @@
       "html_url": "https://github.com/doanbactam/awesome-builder-programs",
       "description": "A curated list of programs, credits, grants, and perks for students, startups, and open-source builders.",
       "stars": 174,
-      "forks": 32,
+      "forks": 33,
       "language": "Unknown",
       "pushed_at": "2026-12-28T07:26:29Z",
       "updated_at": "2026-12-26T14:13:10Z"
@@ -166,11 +166,11 @@
       "full_name": "cofoundy/brand-skills",
       "html_url": "https://github.com/cofoundy/brand-skills",
       "description": "Open-source brand skills that turn an idea into a real brand — name, identity, voice & brand book — without leaving your AI agent. Works in Claude Code, Cursor & 70+ agents.",
-      "stars": 129,
+      "stars": 130,
       "forks": 19,
       "language": "Python",
       "pushed_at": "2026-12-27T18:37:06Z",
-      "updated_at": "2026-12-28T14:06:58Z"
+      "updated_at": "2026-12-29T12:50:40Z"
     }
   ]
 }
