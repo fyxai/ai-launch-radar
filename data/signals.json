@@ -5,29 +5,29 @@
     "type": "github-search",
     "query": "topic:startup stars:>50 pushed:>=2024-01-01"
   },
-  "total_found": 112,
+  "total_found": 113,
   "items": [
     {
       "id": 986349490,
       "full_name": "EdoStra/Marketing-for-Founders",
       "html_url": "https://github.com/EdoStra/Marketing-for-Founders",
       "description": "Practical marketing resources to get the first 10 / 100 / 1000 users for your SaaS / App / Startup",
-      "stars": 7441,
-      "forks": 709,
+      "stars": 7443,
+      "forks": 711,
       "language": "Unknown",
       "pushed_at": "2026-12-28T14:39:46Z",
-      "updated_at": "2027-01-01T03:27:51Z"
+      "updated_at": "2027-01-01T17:37:28Z"
     },
     {
       "id": 1092407718,
       "full_name": "macro-inc/macro",
       "html_url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-      "stars": 7312,
-      "forks": 712,
+      "stars": 7321,
+      "forks": 716,
       "language": "Rust",
       "pushed_at": "2026-12-30T03:47:35Z",
-      "updated_at": "2027-01-01T12:09:51Z"
+      "updated_at": "2027-01-01T21:45:11Z"
     },
     {
       "id": 69400040,
@@ -46,7 +46,7 @@
       "html_url": "https://github.com/bahmutov/start-server-and-test",
       "description": "Starts server, waits for URL, then runs test command; when the tests end, shuts down server",
       "stars": 1585,
-      "forks": 100,
+      "forks": 101,
       "language": "JavaScript",
       "pushed_at": "2026-12-31T08:35:20Z",
       "updated_at": "2026-12-19T15:02:52Z"
@@ -57,10 +57,21 @@
       "html_url": "https://github.com/Ibexoft/awesome-startup-tools-list",
       "description": "List of all tools startups should use.",
       "stars": 1123,
-      "forks": 480,
+      "forks": 483,
       "language": "Unknown",
       "pushed_at": "2026-12-31T11:27:38Z",
       "updated_at": "2027-01-01T00:36:28Z"
+    },
+    {
+      "id": 158286982,
+      "full_name": "maximmax42/Discord-CustomRP",
+      "html_url": "https://github.com/maximmax42/Discord-CustomRP",
+      "description": "Simple custom Rich Presence manager (Playing status) for Discord. Only supports Windows 7 and above. Features running on startup and minimizing to tray. Translated to multiple languages.",
+      "stars": 988,
+      "forks": 132,
+      "language": "C#",
+      "pushed_at": "2027-01-01T18:24:10Z",
+      "updated_at": "2027-01-01T14:21:23Z"
     },
     {
       "id": 557249295,
@@ -68,7 +79,7 @@
       "html_url": "https://github.com/johackim/awesome-indiehackers",
       "description": "Awesome list about indie hackers",
       "stars": 680,
-      "forks": 79,
+      "forks": 81,
       "language": "Unknown",
       "pushed_at": "2026-12-31T19:27:15Z",
       "updated_at": "2026-12-28T07:56:14Z"
@@ -92,7 +103,7 @@
       "stars": 541,
       "forks": 18,
       "language": "Swift",
-      "pushed_at": "2026-12-28T15:08:10Z",
+      "pushed_at": "2027-01-01T20:11:55Z",
       "updated_at": "2026-12-28T21:42:47Z"
     },
     {
@@ -100,11 +111,11 @@
       "full_name": "25H/MayeNano",
       "html_url": "https://github.com/25H/MayeNano",
       "description": "Maye Nano 是一款专注于快速启动工具。我们深知效率的本质是减法而非加法，因此摒弃一切冗余，仅保留最极致的启动体验。它坚持绿色无污染设计，不产生系统垃圾，旨在为 Windows 提供一种更轻盈、更现代的操控方式。",
-      "stars": 522,
+      "stars": 523,
       "forks": 28,
       "language": "C++",
       "pushed_at": "2026-12-27T07:19:53Z",
-      "updated_at": "2026-12-31T13:36:34Z"
+      "updated_at": "2027-01-01T14:43:24Z"
     },
     {
       "id": 1311068285,
@@ -118,23 +129,12 @@
       "updated_at": "2026-12-30T04:24:19Z"
     },
     {
-      "id": 72835816,
-      "full_name": "pegaltier/awesome-utils-dev",
-      "html_url": "https://github.com/pegaltier/awesome-utils-dev",
-      "description": "📔 📚 A curated list of awesome tools, utilities, resources, links, notes, tips, tricks, helpers made by a developer and for developers in order to improve dev journey and boost productivity...",
-      "stars": 311,
-      "forks": 240,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-22T19:07:21Z",
-      "updated_at": "2026-12-17T20:54:31Z"
-    },
-    {
       "id": 1159284606,
       "full_name": "zupcode-com/awesome-free-services-for-your-next-startup-or-saas",
       "html_url": "https://github.com/zupcode-com/awesome-free-services-for-your-next-startup-or-saas",
       "description": "Build your next startup for FREE with services ranging from website design, app development, idea validation, user testing, saas feedback, seo audit, marketing hacks, growth consulting, fundraising help and many more services! by people from various subreddits. This list is curated manually and updated every week",
       "stars": 233,
-      "forks": 33,
+      "forks": 34,
       "language": "Unknown",
       "pushed_at": "2026-12-28T07:54:04Z",
       "updated_at": "2026-12-31T13:58:55Z"
@@ -145,7 +145,7 @@
       "html_url": "https://github.com/alvinunreal/awesome-submitlist",
       "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
       "stars": 209,
-      "forks": 16,
+      "forks": 17,
       "language": "JavaScript",
       "pushed_at": "2026-12-28T06:34:04Z",
       "updated_at": "2026-12-31T10:21:50Z"
@@ -156,7 +156,7 @@
       "html_url": "https://github.com/doanbactam/awesome-builder-programs",
       "description": "A curated list of programs, credits, grants, and perks for students, startups, and open-source builders.",
       "stars": 176,
-      "forks": 36,
+      "forks": 37,
       "language": "Unknown",
       "pushed_at": "2026-12-31T16:47:40Z",
       "updated_at": "2027-01-01T02:34:26Z"
